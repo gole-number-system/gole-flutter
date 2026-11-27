@@ -1,0 +1,29 @@
+# Miscellaneous
+*.log
+*.swp
+.DS_Store
+.history
+
+# IDE
+*.iml
+.idea/
+
+# Dart, Flutter and pub
+# Libraries do not commit pubspec.lock: https://dart.dev/guides/libraries/private-files#pubspeclock
+pubspec.lock
+.dart_tool/
+.flutter-plugins-dependencies
+build/
+coverage/
+**/doc/api/
+
+# Platform folders of the example apps are generated with `flutter create .`
+**/example/android/
+**/example/ios/
+**/example/web/
+**/example/linux/
+**/example/macos/
+**/example/windows/
+**/example/.metadata
+**/example/.gitignore
+**/example/analysis_options.yaml

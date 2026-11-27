@@ -1,0 +1,15 @@
+name: gole_flutter_workspace
+description: Workspace for the Gole Number System packages for Dart and Flutter.
+publish_to: none
+
+environment:
+  sdk: ^3.11.0
+
+workspace:
+  - packages/gole_core
+  - packages/flutter_gole
+  - packages/flutter_gole_charts
+  - packages/flutter_gole_charts/example
+
+dev_dependencies:
+  flutter_lints: ^6.0.0

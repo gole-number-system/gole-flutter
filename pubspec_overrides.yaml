@@ -1,0 +1,5 @@
+# Temporary. Delete this file once gole_number_system_fonts is published on pub.dev.
+# Until then it points the workspace at a checkout of the fonts repository next to this one.
+dependency_overrides:
+  gole_number_system_fonts:
+    path: ../gole-number-system-fonts-flutter

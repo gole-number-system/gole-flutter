@@ -1,0 +1,6740 @@
+{
+ "description": "Test vectors for the Gole Number System text conversion. Generated from the TypeScript gole-core package, which is the source of truth for behaviour.",
+ "inputTypes": "int, double, bigint and string. The value is always given as a string; parse it to the type named.",
+ "vectors": [
+  {
+   "function": "toGole",
+   "input": {
+    "type": "int",
+    "value": "7"
+   },
+   "options": {},
+   "expected": "07"
+  },
+  {
+   "function": "toGolePua",
+   "input": {
+    "type": "int",
+    "value": "7"
+   },
+   "options": {},
+   "expected": ""
+  },
+  {
+   "function": "golePairs",
+   "input": {
+    "type": "int",
+    "value": "7"
+   },
+   "options": {},
+   "expected": [
+    "07"
+   ]
+  },
+  {
+   "function": "goleLabel",
+   "input": {
+    "type": "int",
+    "value": "7"
+   },
+   "options": {},
+   "expected": "7"
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "int",
+    "value": "35"
+   },
+   "options": {},
+   "expected": "35"
+  },
+  {
+   "function": "toGolePua",
+   "input": {
+    "type": "int",
+    "value": "35"
+   },
+   "options": {},
+   "expected": ""
+  },
+  {
+   "function": "golePairs",
+   "input": {
+    "type": "int",
+    "value": "35"
+   },
+   "options": {},
+   "expected": [
+    "35"
+   ]
+  },
+  {
+   "function": "goleLabel",
+   "input": {
+    "type": "int",
+    "value": "35"
+   },
+   "options": {},
+   "expected": "35"
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "int",
+    "value": "123"
+   },
+   "options": {},
+   "expected": "0123"
+  },
+  {
+   "function": "toGolePua",
+   "input": {
+    "type": "int",
+    "value": "123"
+   },
+   "options": {},
+   "expected": ""
+  },
+  {
+   "function": "golePairs",
+   "input": {
+    "type": "int",
+    "value": "123"
+   },
+   "options": {},
+   "expected": [
+    "01",
+    "23"
+   ]
+  },
+  {
+   "function": "goleLabel",
+   "input": {
+    "type": "int",
+    "value": "123"
+   },
+   "options": {},
+   "expected": "123"
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "int",
+    "value": "2026"
+   },
+   "options": {},
+   "expected": "2026"
+  },
+  {
+   "function": "toGolePua",
+   "input": {
+    "type": "int",
+    "value": "2026"
+   },
+   "options": {},
+   "expected": ""
+  },
+  {
+   "function": "golePairs",
+   "input": {
+    "type": "int",
+    "value": "2026"
+   },
+   "options": {},
+   "expected": [
+    "20",
+    "26"
+   ]
+  },
+  {
+   "function": "goleLabel",
+   "input": {
+    "type": "int",
+    "value": "2026"
+   },
+   "options": {},
+   "expected": "2026"
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "int",
+    "value": "0"
+   },
+   "options": {},
+   "expected": "00"
+  },
+  {
+   "function": "toGolePua",
+   "input": {
+    "type": "int",
+    "value": "0"
+   },
+   "options": {},
+   "expected": ""
+  },
+  {
+   "function": "golePairs",
+   "input": {
+    "type": "int",
+    "value": "0"
+   },
+   "options": {},
+   "expected": [
+    "00"
+   ]
+  },
+  {
+   "function": "goleLabel",
+   "input": {
+    "type": "int",
+    "value": "0"
+   },
+   "options": {},
+   "expected": "0"
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "int",
+    "value": "100000"
+   },
+   "options": {},
+   "expected": "100000"
+  },
+  {
+   "function": "toGolePua",
+   "input": {
+    "type": "int",
+    "value": "100000"
+   },
+   "options": {},
+   "expected": ""
+  },
+  {
+   "function": "golePairs",
+   "input": {
+    "type": "int",
+    "value": "100000"
+   },
+   "options": {},
+   "expected": [
+    "10",
+    "00",
+    "00"
+   ]
+  },
+  {
+   "function": "goleLabel",
+   "input": {
+    "type": "int",
+    "value": "100000"
+   },
+   "options": {},
+   "expected": "100000"
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "int",
+    "value": "99"
+   },
+   "options": {},
+   "expected": "99"
+  },
+  {
+   "function": "toGolePua",
+   "input": {
+    "type": "int",
+    "value": "99"
+   },
+   "options": {},
+   "expected": ""
+  },
+  {
+   "function": "golePairs",
+   "input": {
+    "type": "int",
+    "value": "99"
+   },
+   "options": {},
+   "expected": [
+    "99"
+   ]
+  },
+  {
+   "function": "goleLabel",
+   "input": {
+    "type": "int",
+    "value": "99"
+   },
+   "options": {},
+   "expected": "99"
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "int",
+    "value": "100"
+   },
+   "options": {},
+   "expected": "0100"
+  },
+  {
+   "function": "toGolePua",
+   "input": {
+    "type": "int",
+    "value": "100"
+   },
+   "options": {},
+   "expected": ""
+  },
+  {
+   "function": "golePairs",
+   "input": {
+    "type": "int",
+    "value": "100"
+   },
+   "options": {},
+   "expected": [
+    "01",
+    "00"
+   ]
+  },
+  {
+   "function": "goleLabel",
+   "input": {
+    "type": "int",
+    "value": "100"
+   },
+   "options": {},
+   "expected": "100"
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "int",
+    "value": "-123"
+   },
+   "options": {},
+   "expected": "-0123"
+  },
+  {
+   "function": "toGolePua",
+   "input": {
+    "type": "int",
+    "value": "-123"
+   },
+   "options": {},
+   "expected": "-"
+  },
+  {
+   "function": "golePairs",
+   "input": {
+    "type": "int",
+    "value": "-123"
+   },
+   "options": {},
+   "expected": [
+    "01",
+    "23"
+   ]
+  },
+  {
+   "function": "goleLabel",
+   "input": {
+    "type": "int",
+    "value": "-123"
+   },
+   "options": {},
+   "expected": "-123"
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "bigint",
+    "value": "1863486135148634156"
+   },
+   "options": {},
+   "expected": "01863486135148634156"
+  },
+  {
+   "function": "toGolePua",
+   "input": {
+    "type": "bigint",
+    "value": "1863486135148634156"
+   },
+   "options": {},
+   "expected": ""
+  },
+  {
+   "function": "golePairs",
+   "input": {
+    "type": "bigint",
+    "value": "1863486135148634156"
+   },
+   "options": {},
+   "expected": [
+    "01",
+    "86",
+    "34",
+    "86",
+    "13",
+    "51",
+    "48",
+    "63",
+    "41",
+    "56"
+   ]
+  },
+  {
+   "function": "goleLabel",
+   "input": {
+    "type": "bigint",
+    "value": "1863486135148634156"
+   },
+   "options": {},
+   "expected": "1863486135148634156"
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "bigint",
+    "value": "-98765432109876543210"
+   },
+   "options": {},
+   "expected": "-98765432109876543210"
+  },
+  {
+   "function": "toGolePua",
+   "input": {
+    "type": "bigint",
+    "value": "-98765432109876543210"
+   },
+   "options": {},
+   "expected": "-"
+  },
+  {
+   "function": "golePairs",
+   "input": {
+    "type": "bigint",
+    "value": "-98765432109876543210"
+   },
+   "options": {},
+   "expected": [
+    "98",
+    "76",
+    "54",
+    "32",
+    "10",
+    "98",
+    "76",
+    "54",
+    "32",
+    "10"
+   ]
+  },
+  {
+   "function": "goleLabel",
+   "input": {
+    "type": "bigint",
+    "value": "-98765432109876543210"
+   },
+   "options": {},
+   "expected": "-98765432109876543210"
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "string",
+    "value": "007"
+   },
+   "options": {},
+   "expected": "0007"
+  },
+  {
+   "function": "toGolePua",
+   "input": {
+    "type": "string",
+    "value": "007"
+   },
+   "options": {},
+   "expected": ""
+  },
+  {
+   "function": "golePairs",
+   "input": {
+    "type": "string",
+    "value": "007"
+   },
+   "options": {},
+   "expected": [
+    "00",
+    "07"
+   ]
+  },
+  {
+   "function": "goleLabel",
+   "input": {
+    "type": "string",
+    "value": "007"
+   },
+   "options": {},
+   "expected": "007"
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "string",
+    "value": "1,00,000"
+   },
+   "options": {},
+   "expected": "100000"
+  },
+  {
+   "function": "toGolePua",
+   "input": {
+    "type": "string",
+    "value": "1,00,000"
+   },
+   "options": {},
+   "expected": ""
+  },
+  {
+   "function": "golePairs",
+   "input": {
+    "type": "string",
+    "value": "1,00,000"
+   },
+   "options": {},
+   "expected": [
+    "10",
+    "00",
+    "00"
+   ]
+  },
+  {
+   "function": "goleLabel",
+   "input": {
+    "type": "string",
+    "value": "1,00,000"
+   },
+   "options": {},
+   "expected": "100000"
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "string",
+    "value": "1,234,567"
+   },
+   "options": {},
+   "expected": "01234567"
+  },
+  {
+   "function": "toGolePua",
+   "input": {
+    "type": "string",
+    "value": "1,234,567"
+   },
+   "options": {},
+   "expected": ""
+  },
+  {
+   "function": "golePairs",
+   "input": {
+    "type": "string",
+    "value": "1,234,567"
+   },
+   "options": {},
+   "expected": [
+    "01",
+    "23",
+    "45",
+    "67"
+   ]
+  },
+  {
+   "function": "goleLabel",
+   "input": {
+    "type": "string",
+    "value": "1,234,567"
+   },
+   "options": {},
+   "expected": "1234567"
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "string",
+    "value": "1_000"
+   },
+   "options": {},
+   "expected": "1000"
+  },
+  {
+   "function": "toGolePua",
+   "input": {
+    "type": "string",
+    "value": "1_000"
+   },
+   "options": {},
+   "expected": ""
+  },
+  {
+   "function": "golePairs",
+   "input": {
+    "type": "string",
+    "value": "1_000"
+   },
+   "options": {},
+   "expected": [
+    "10",
+    "00"
+   ]
+  },
+  {
+   "function": "goleLabel",
+   "input": {
+    "type": "string",
+    "value": "1_000"
+   },
+   "options": {},
+   "expected": "1000"
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "string",
+    "value": "1 234.5"
+   },
+   "options": {},
+   "expected": "1234.50"
+  },
+  {
+   "function": "toGolePua",
+   "input": {
+    "type": "string",
+    "value": "1 234.5"
+   },
+   "options": {},
+   "expected": "."
+  },
+  {
+   "function": "golePairs",
+   "input": {
+    "type": "string",
+    "value": "1 234.5"
+   },
+   "options": {},
+   "expected": [
+    "12",
+    "34",
+    "50"
+   ]
+  },
+  {
+   "function": "goleLabel",
+   "input": {
+    "type": "string",
+    "value": "1 234.5"
+   },
+   "options": {},
+   "expected": "1234.5"
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "string",
+    "value": "1863486135148634156"
+   },
+   "options": {},
+   "expected": "01863486135148634156"
+  },
+  {
+   "function": "toGolePua",
+   "input": {
+    "type": "string",
+    "value": "1863486135148634156"
+   },
+   "options": {},
+   "expected": ""
+  },
+  {
+   "function": "golePairs",
+   "input": {
+    "type": "string",
+    "value": "1863486135148634156"
+   },
+   "options": {},
+   "expected": [
+    "01",
+    "86",
+    "34",
+    "86",
+    "13",
+    "51",
+    "48",
+    "63",
+    "41",
+    "56"
+   ]
+  },
+  {
+   "function": "goleLabel",
+   "input": {
+    "type": "string",
+    "value": "1863486135148634156"
+   },
+   "options": {},
+   "expected": "1863486135148634156"
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "string",
+    "value": "144.00"
+   },
+   "options": {},
+   "expected": "0144.00"
+  },
+  {
+   "function": "toGolePua",
+   "input": {
+    "type": "string",
+    "value": "144.00"
+   },
+   "options": {},
+   "expected": "."
+  },
+  {
+   "function": "golePairs",
+   "input": {
+    "type": "string",
+    "value": "144.00"
+   },
+   "options": {},
+   "expected": [
+    "01",
+    "44",
+    "00"
+   ]
+  },
+  {
+   "function": "goleLabel",
+   "input": {
+    "type": "string",
+    "value": "144.00"
+   },
+   "options": {},
+   "expected": "144.00"
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "double",
+    "value": "12.5"
+   },
+   "options": {},
+   "expected": "12.50"
+  },
+  {
+   "function": "toGolePua",
+   "input": {
+    "type": "double",
+    "value": "12.5"
+   },
+   "options": {},
+   "expected": "."
+  },
+  {
+   "function": "golePairs",
+   "input": {
+    "type": "double",
+    "value": "12.5"
+   },
+   "options": {},
+   "expected": [
+    "12",
+    "50"
+   ]
+  },
+  {
+   "function": "goleLabel",
+   "input": {
+    "type": "double",
+    "value": "12.5"
+   },
+   "options": {},
+   "expected": "12.5"
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "double",
+    "value": "0.375"
+   },
+   "options": {},
+   "expected": "00.3750"
+  },
+  {
+   "function": "toGolePua",
+   "input": {
+    "type": "double",
+    "value": "0.375"
+   },
+   "options": {},
+   "expected": "."
+  },
+  {
+   "function": "golePairs",
+   "input": {
+    "type": "double",
+    "value": "0.375"
+   },
+   "options": {},
+   "expected": [
+    "00",
+    "37",
+    "50"
+   ]
+  },
+  {
+   "function": "goleLabel",
+   "input": {
+    "type": "double",
+    "value": "0.375"
+   },
+   "options": {},
+   "expected": "0.375"
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "string",
+    "value": "0.375"
+   },
+   "options": {},
+   "expected": "00.3750"
+  },
+  {
+   "function": "toGolePua",
+   "input": {
+    "type": "string",
+    "value": "0.375"
+   },
+   "options": {},
+   "expected": "."
+  },
+  {
+   "function": "golePairs",
+   "input": {
+    "type": "string",
+    "value": "0.375"
+   },
+   "options": {},
+   "expected": [
+    "00",
+    "37",
+    "50"
+   ]
+  },
+  {
+   "function": "goleLabel",
+   "input": {
+    "type": "string",
+    "value": "0.375"
+   },
+   "options": {},
+   "expected": "0.375"
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "string",
+    "value": ".5"
+   },
+   "options": {},
+   "expected": "00.50"
+  },
+  {
+   "function": "toGolePua",
+   "input": {
+    "type": "string",
+    "value": ".5"
+   },
+   "options": {},
+   "expected": "."
+  },
+  {
+   "function": "golePairs",
+   "input": {
+    "type": "string",
+    "value": ".5"
+   },
+   "options": {},
+   "expected": [
+    "00",
+    "50"
+   ]
+  },
+  {
+   "function": "goleLabel",
+   "input": {
+    "type": "string",
+    "value": ".5"
+   },
+   "options": {},
+   "expected": "0.5"
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "string",
+    "value": "5."
+   },
+   "options": {},
+   "expected": "05"
+  },
+  {
+   "function": "toGolePua",
+   "input": {
+    "type": "string",
+    "value": "5."
+   },
+   "options": {},
+   "expected": ""
+  },
+  {
+   "function": "golePairs",
+   "input": {
+    "type": "string",
+    "value": "5."
+   },
+   "options": {},
+   "expected": [
+    "05"
+   ]
+  },
+  {
+   "function": "goleLabel",
+   "input": {
+    "type": "string",
+    "value": "5."
+   },
+   "options": {},
+   "expected": "5."
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "string",
+    "value": "1,234.5"
+   },
+   "options": {},
+   "expected": "1234.50"
+  },
+  {
+   "function": "toGolePua",
+   "input": {
+    "type": "string",
+    "value": "1,234.5"
+   },
+   "options": {},
+   "expected": "."
+  },
+  {
+   "function": "golePairs",
+   "input": {
+    "type": "string",
+    "value": "1,234.5"
+   },
+   "options": {},
+   "expected": [
+    "12",
+    "34",
+    "50"
+   ]
+  },
+  {
+   "function": "goleLabel",
+   "input": {
+    "type": "string",
+    "value": "1,234.5"
+   },
+   "options": {},
+   "expected": "1234.5"
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "double",
+    "value": "1e21"
+   },
+   "options": {},
+   "expected": "1000000000000000000000"
+  },
+  {
+   "function": "toGolePua",
+   "input": {
+    "type": "double",
+    "value": "1e21"
+   },
+   "options": {},
+   "expected": ""
+  },
+  {
+   "function": "golePairs",
+   "input": {
+    "type": "double",
+    "value": "1e21"
+   },
+   "options": {},
+   "expected": [
+    "10",
+    "00",
+    "00",
+    "00",
+    "00",
+    "00",
+    "00",
+    "00",
+    "00",
+    "00",
+    "00"
+   ]
+  },
+  {
+   "function": "goleLabel",
+   "input": {
+    "type": "double",
+    "value": "1e21"
+   },
+   "options": {},
+   "expected": "1000000000000000000000"
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "double",
+    "value": "1e-7"
+   },
+   "options": {},
+   "expected": "00.00000010"
+  },
+  {
+   "function": "toGolePua",
+   "input": {
+    "type": "double",
+    "value": "1e-7"
+   },
+   "options": {},
+   "expected": "."
+  },
+  {
+   "function": "golePairs",
+   "input": {
+    "type": "double",
+    "value": "1e-7"
+   },
+   "options": {},
+   "expected": [
+    "00",
+    "00",
+    "00",
+    "00",
+    "10"
+   ]
+  },
+  {
+   "function": "goleLabel",
+   "input": {
+    "type": "double",
+    "value": "1e-7"
+   },
+   "options": {},
+   "expected": "0.0000001"
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "double",
+    "value": "1.5e-7"
+   },
+   "options": {},
+   "expected": "00.00000015"
+  },
+  {
+   "function": "toGolePua",
+   "input": {
+    "type": "double",
+    "value": "1.5e-7"
+   },
+   "options": {},
+   "expected": "."
+  },
+  {
+   "function": "golePairs",
+   "input": {
+    "type": "double",
+    "value": "1.5e-7"
+   },
+   "options": {},
+   "expected": [
+    "00",
+    "00",
+    "00",
+    "00",
+    "15"
+   ]
+  },
+  {
+   "function": "goleLabel",
+   "input": {
+    "type": "double",
+    "value": "1.5e-7"
+   },
+   "options": {},
+   "expected": "0.00000015"
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "string",
+    "value": "1.25e3"
+   },
+   "options": {},
+   "expected": "1250"
+  },
+  {
+   "function": "toGolePua",
+   "input": {
+    "type": "string",
+    "value": "1.25e3"
+   },
+   "options": {},
+   "expected": ""
+  },
+  {
+   "function": "golePairs",
+   "input": {
+    "type": "string",
+    "value": "1.25e3"
+   },
+   "options": {},
+   "expected": [
+    "12",
+    "50"
+   ]
+  },
+  {
+   "function": "goleLabel",
+   "input": {
+    "type": "string",
+    "value": "1.25e3"
+   },
+   "options": {},
+   "expected": "1250"
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "string",
+    "value": "-12e-1"
+   },
+   "options": {},
+   "expected": "-01.20"
+  },
+  {
+   "function": "toGolePua",
+   "input": {
+    "type": "string",
+    "value": "-12e-1"
+   },
+   "options": {},
+   "expected": "-."
+  },
+  {
+   "function": "golePairs",
+   "input": {
+    "type": "string",
+    "value": "-12e-1"
+   },
+   "options": {},
+   "expected": [
+    "01",
+    "20"
+   ]
+  },
+  {
+   "function": "goleLabel",
+   "input": {
+    "type": "string",
+    "value": "-12e-1"
+   },
+   "options": {},
+   "expected": "-1.2"
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "string",
+    "value": "1E3"
+   },
+   "options": {},
+   "expected": "1000"
+  },
+  {
+   "function": "toGolePua",
+   "input": {
+    "type": "string",
+    "value": "1E3"
+   },
+   "options": {},
+   "expected": ""
+  },
+  {
+   "function": "golePairs",
+   "input": {
+    "type": "string",
+    "value": "1E3"
+   },
+   "options": {},
+   "expected": [
+    "10",
+    "00"
+   ]
+  },
+  {
+   "function": "goleLabel",
+   "input": {
+    "type": "string",
+    "value": "1E3"
+   },
+   "options": {},
+   "expected": "1000"
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "double",
+    "value": "12"
+   },
+   "options": {},
+   "expected": "12"
+  },
+  {
+   "function": "toGolePua",
+   "input": {
+    "type": "double",
+    "value": "12"
+   },
+   "options": {},
+   "expected": ""
+  },
+  {
+   "function": "golePairs",
+   "input": {
+    "type": "double",
+    "value": "12"
+   },
+   "options": {},
+   "expected": [
+    "12"
+   ]
+  },
+  {
+   "function": "goleLabel",
+   "input": {
+    "type": "double",
+    "value": "12"
+   },
+   "options": {},
+   "expected": "12"
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "double",
+    "value": "-0.5"
+   },
+   "options": {},
+   "expected": "-00.50"
+  },
+  {
+   "function": "toGolePua",
+   "input": {
+    "type": "double",
+    "value": "-0.5"
+   },
+   "options": {},
+   "expected": "-."
+  },
+  {
+   "function": "golePairs",
+   "input": {
+    "type": "double",
+    "value": "-0.5"
+   },
+   "options": {},
+   "expected": [
+    "00",
+    "50"
+   ]
+  },
+  {
+   "function": "goleLabel",
+   "input": {
+    "type": "double",
+    "value": "-0.5"
+   },
+   "options": {},
+   "expected": "-0.5"
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "double",
+    "value": "-4.5"
+   },
+   "options": {},
+   "expected": "-04.50"
+  },
+  {
+   "function": "toGolePua",
+   "input": {
+    "type": "double",
+    "value": "-4.5"
+   },
+   "options": {},
+   "expected": "-."
+  },
+  {
+   "function": "goleLabel",
+   "input": {
+    "type": "double",
+    "value": "-4.5"
+   },
+   "options": {},
+   "expected": "-4.5"
+  },
+  {
+   "function": "goleSegments",
+   "input": {
+    "type": "double",
+    "value": "-4.5"
+   },
+   "options": {},
+   "expected": [
+    {
+     "type": "text",
+     "text": "-"
+    },
+    {
+     "type": "number",
+     "text": "04.50",
+     "value": "4.5",
+     "integer": "04",
+     "separator": ".",
+     "fraction": "50",
+     "pairs": [
+      "04",
+      "50"
+     ],
+     "integerPairs": 1,
+     "padLeft": 1,
+     "padRight": 1
+    }
+   ]
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "string",
+    "value": "−4.5"
+   },
+   "options": {},
+   "expected": "−04.50"
+  },
+  {
+   "function": "toGolePua",
+   "input": {
+    "type": "string",
+    "value": "−4.5"
+   },
+   "options": {},
+   "expected": "−."
+  },
+  {
+   "function": "goleLabel",
+   "input": {
+    "type": "string",
+    "value": "−4.5"
+   },
+   "options": {},
+   "expected": "−4.5"
+  },
+  {
+   "function": "goleSegments",
+   "input": {
+    "type": "string",
+    "value": "−4.5"
+   },
+   "options": {},
+   "expected": [
+    {
+     "type": "text",
+     "text": "−"
+    },
+    {
+     "type": "number",
+     "text": "04.50",
+     "value": "4.5",
+     "integer": "04",
+     "separator": ".",
+     "fraction": "50",
+     "pairs": [
+      "04",
+      "50"
+     ],
+     "integerPairs": 1,
+     "padLeft": 1,
+     "padRight": 1
+    }
+   ]
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "string",
+    "value": "+7"
+   },
+   "options": {},
+   "expected": "+07"
+  },
+  {
+   "function": "toGolePua",
+   "input": {
+    "type": "string",
+    "value": "+7"
+   },
+   "options": {},
+   "expected": "+"
+  },
+  {
+   "function": "goleLabel",
+   "input": {
+    "type": "string",
+    "value": "+7"
+   },
+   "options": {},
+   "expected": "+7"
+  },
+  {
+   "function": "goleSegments",
+   "input": {
+    "type": "string",
+    "value": "+7"
+   },
+   "options": {},
+   "expected": [
+    {
+     "type": "text",
+     "text": "+"
+    },
+    {
+     "type": "number",
+     "text": "07",
+     "value": "7",
+     "integer": "07",
+     "separator": "",
+     "fraction": "",
+     "pairs": [
+      "07"
+     ],
+     "integerPairs": 1,
+     "padLeft": 1,
+     "padRight": 0
+    }
+   ]
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "string",
+    "value": "-0"
+   },
+   "options": {},
+   "expected": "-00"
+  },
+  {
+   "function": "toGolePua",
+   "input": {
+    "type": "string",
+    "value": "-0"
+   },
+   "options": {},
+   "expected": "-"
+  },
+  {
+   "function": "goleLabel",
+   "input": {
+    "type": "string",
+    "value": "-0"
+   },
+   "options": {},
+   "expected": "-0"
+  },
+  {
+   "function": "goleSegments",
+   "input": {
+    "type": "string",
+    "value": "-0"
+   },
+   "options": {},
+   "expected": [
+    {
+     "type": "text",
+     "text": "-"
+    },
+    {
+     "type": "number",
+     "text": "00",
+     "value": "0",
+     "integer": "00",
+     "separator": "",
+     "fraction": "",
+     "pairs": [
+      "00"
+     ],
+     "integerPairs": 1,
+     "padLeft": 1,
+     "padRight": 0
+    }
+   ]
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "double",
+    "value": "12747.2"
+   },
+   "options": {
+    "decimals": 2
+   },
+   "expected": "012747.20"
+  },
+  {
+   "function": "goleLabel",
+   "input": {
+    "type": "double",
+    "value": "12747.2"
+   },
+   "options": {
+    "decimals": 2
+   },
+   "expected": "12747.20"
+  },
+  {
+   "function": "golePairs",
+   "input": {
+    "type": "double",
+    "value": "12747.2"
+   },
+   "options": {
+    "decimals": 2
+   },
+   "expected": [
+    "01",
+    "27",
+    "47",
+    "20"
+   ]
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "double",
+    "value": "1.005"
+   },
+   "options": {
+    "decimals": 2
+   },
+   "expected": "01.01"
+  },
+  {
+   "function": "goleLabel",
+   "input": {
+    "type": "double",
+    "value": "1.005"
+   },
+   "options": {
+    "decimals": 2
+   },
+   "expected": "1.01"
+  },
+  {
+   "function": "golePairs",
+   "input": {
+    "type": "double",
+    "value": "1.005"
+   },
+   "options": {
+    "decimals": 2
+   },
+   "expected": [
+    "01",
+    "01"
+   ]
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "double",
+    "value": "9.999"
+   },
+   "options": {
+    "decimals": 2
+   },
+   "expected": "10.00"
+  },
+  {
+   "function": "goleLabel",
+   "input": {
+    "type": "double",
+    "value": "9.999"
+   },
+   "options": {
+    "decimals": 2
+   },
+   "expected": "10.00"
+  },
+  {
+   "function": "golePairs",
+   "input": {
+    "type": "double",
+    "value": "9.999"
+   },
+   "options": {
+    "decimals": 2
+   },
+   "expected": [
+    "10",
+    "00"
+   ]
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "double",
+    "value": "99.5"
+   },
+   "options": {
+    "decimals": 0
+   },
+   "expected": "0100"
+  },
+  {
+   "function": "goleLabel",
+   "input": {
+    "type": "double",
+    "value": "99.5"
+   },
+   "options": {
+    "decimals": 0
+   },
+   "expected": "100"
+  },
+  {
+   "function": "golePairs",
+   "input": {
+    "type": "double",
+    "value": "99.5"
+   },
+   "options": {
+    "decimals": 0
+   },
+   "expected": [
+    "01",
+    "00"
+   ]
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "double",
+    "value": "0.125"
+   },
+   "options": {
+    "decimals": 1
+   },
+   "expected": "00.10"
+  },
+  {
+   "function": "goleLabel",
+   "input": {
+    "type": "double",
+    "value": "0.125"
+   },
+   "options": {
+    "decimals": 1
+   },
+   "expected": "0.1"
+  },
+  {
+   "function": "golePairs",
+   "input": {
+    "type": "double",
+    "value": "0.125"
+   },
+   "options": {
+    "decimals": 1
+   },
+   "expected": [
+    "00",
+    "10"
+   ]
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "int",
+    "value": "7"
+   },
+   "options": {
+    "decimals": 3
+   },
+   "expected": "07.0000"
+  },
+  {
+   "function": "goleLabel",
+   "input": {
+    "type": "int",
+    "value": "7"
+   },
+   "options": {
+    "decimals": 3
+   },
+   "expected": "7.000"
+  },
+  {
+   "function": "golePairs",
+   "input": {
+    "type": "int",
+    "value": "7"
+   },
+   "options": {
+    "decimals": 3
+   },
+   "expected": [
+    "07",
+    "00",
+    "00"
+   ]
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "string",
+    "value": "12345678901234567890.129"
+   },
+   "options": {
+    "decimals": 2
+   },
+   "expected": "12345678901234567890.13"
+  },
+  {
+   "function": "goleLabel",
+   "input": {
+    "type": "string",
+    "value": "12345678901234567890.129"
+   },
+   "options": {
+    "decimals": 2
+   },
+   "expected": "12345678901234567890.13"
+  },
+  {
+   "function": "golePairs",
+   "input": {
+    "type": "string",
+    "value": "12345678901234567890.129"
+   },
+   "options": {
+    "decimals": 2
+   },
+   "expected": [
+    "12",
+    "34",
+    "56",
+    "78",
+    "90",
+    "12",
+    "34",
+    "56",
+    "78",
+    "90",
+    "13"
+   ]
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "string",
+    "value": "-0.005"
+   },
+   "options": {
+    "decimals": 2
+   },
+   "expected": "-00.01"
+  },
+  {
+   "function": "goleLabel",
+   "input": {
+    "type": "string",
+    "value": "-0.005"
+   },
+   "options": {
+    "decimals": 2
+   },
+   "expected": "-0.01"
+  },
+  {
+   "function": "golePairs",
+   "input": {
+    "type": "string",
+    "value": "-0.005"
+   },
+   "options": {
+    "decimals": 2
+   },
+   "expected": [
+    "00",
+    "01"
+   ]
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "string",
+    "value": "999.995"
+   },
+   "options": {
+    "decimals": 2
+   },
+   "expected": "1000.00"
+  },
+  {
+   "function": "goleLabel",
+   "input": {
+    "type": "string",
+    "value": "999.995"
+   },
+   "options": {
+    "decimals": 2
+   },
+   "expected": "1000.00"
+  },
+  {
+   "function": "golePairs",
+   "input": {
+    "type": "string",
+    "value": "999.995"
+   },
+   "options": {
+    "decimals": 2
+   },
+   "expected": [
+    "10",
+    "00",
+    "00"
+   ]
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "string",
+    "value": "0.5"
+   },
+   "options": {
+    "decimals": 0
+   },
+   "expected": "01"
+  },
+  {
+   "function": "goleLabel",
+   "input": {
+    "type": "string",
+    "value": "0.5"
+   },
+   "options": {
+    "decimals": 0
+   },
+   "expected": "1"
+  },
+  {
+   "function": "golePairs",
+   "input": {
+    "type": "string",
+    "value": "0.5"
+   },
+   "options": {
+    "decimals": 0
+   },
+   "expected": [
+    "01"
+   ]
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "string",
+    "value": "0.4"
+   },
+   "options": {
+    "decimals": 0
+   },
+   "expected": "00"
+  },
+  {
+   "function": "goleLabel",
+   "input": {
+    "type": "string",
+    "value": "0.4"
+   },
+   "options": {
+    "decimals": 0
+   },
+   "expected": "0"
+  },
+  {
+   "function": "golePairs",
+   "input": {
+    "type": "string",
+    "value": "0.4"
+   },
+   "options": {
+    "decimals": 0
+   },
+   "expected": [
+    "00"
+   ]
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "bigint",
+    "value": "12"
+   },
+   "options": {
+    "decimals": 2
+   },
+   "expected": "12.00"
+  },
+  {
+   "function": "goleLabel",
+   "input": {
+    "type": "bigint",
+    "value": "12"
+   },
+   "options": {
+    "decimals": 2
+   },
+   "expected": "12.00"
+  },
+  {
+   "function": "golePairs",
+   "input": {
+    "type": "bigint",
+    "value": "12"
+   },
+   "options": {
+    "decimals": 2
+   },
+   "expected": [
+    "12",
+    "00"
+   ]
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "int",
+    "value": "1"
+   },
+   "options": {
+    "decimals": -1
+   },
+   "throws": "RangeError"
+  },
+  {
+   "function": "goleLabel",
+   "input": {
+    "type": "int",
+    "value": "1"
+   },
+   "options": {
+    "decimals": -1
+   },
+   "throws": "RangeError"
+  },
+  {
+   "function": "golePairs",
+   "input": {
+    "type": "int",
+    "value": "1"
+   },
+   "options": {
+    "decimals": -1
+   },
+   "throws": "RangeError"
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "string",
+    "value": "Bill 505-2347"
+   },
+   "options": {
+    "decimals": 2
+   },
+   "expected": "Bill 0505-2347"
+  },
+  {
+   "function": "goleLabel",
+   "input": {
+    "type": "string",
+    "value": "Bill 505-2347"
+   },
+   "options": {
+    "decimals": 2
+   },
+   "expected": "Bill 505-2347"
+  },
+  {
+   "function": "golePairs",
+   "input": {
+    "type": "string",
+    "value": "Bill 505-2347"
+   },
+   "options": {
+    "decimals": 2
+   },
+   "expected": [
+    "05",
+    "05",
+    "23",
+    "47"
+   ]
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "int",
+    "value": "7"
+   },
+   "options": {
+    "minPairs": 2
+   },
+   "expected": "0007"
+  },
+  {
+   "function": "toGolePua",
+   "input": {
+    "type": "int",
+    "value": "7"
+   },
+   "options": {
+    "minPairs": 2
+   },
+   "expected": ""
+  },
+  {
+   "function": "goleSegments",
+   "input": {
+    "type": "int",
+    "value": "7"
+   },
+   "options": {
+    "minPairs": 2
+   },
+   "expected": [
+    {
+     "type": "number",
+     "text": "0007",
+     "value": "7",
+     "integer": "0007",
+     "separator": "",
+     "fraction": "",
+     "pairs": [
+      "00",
+      "07"
+     ],
+     "integerPairs": 2,
+     "padLeft": 3,
+     "padRight": 0
+    }
+   ]
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "int",
+    "value": "12345"
+   },
+   "options": {
+    "minPairs": 2
+   },
+   "expected": "012345"
+  },
+  {
+   "function": "toGolePua",
+   "input": {
+    "type": "int",
+    "value": "12345"
+   },
+   "options": {
+    "minPairs": 2
+   },
+   "expected": ""
+  },
+  {
+   "function": "goleSegments",
+   "input": {
+    "type": "int",
+    "value": "12345"
+   },
+   "options": {
+    "minPairs": 2
+   },
+   "expected": [
+    {
+     "type": "number",
+     "text": "012345",
+     "value": "12345",
+     "integer": "012345",
+     "separator": "",
+     "fraction": "",
+     "pairs": [
+      "01",
+      "23",
+      "45"
+     ],
+     "integerPairs": 3,
+     "padLeft": 1,
+     "padRight": 0
+    }
+   ]
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "int",
+    "value": "7"
+   },
+   "options": {
+    "minPairs": 3
+   },
+   "expected": "000007"
+  },
+  {
+   "function": "toGolePua",
+   "input": {
+    "type": "int",
+    "value": "7"
+   },
+   "options": {
+    "minPairs": 3
+   },
+   "expected": ""
+  },
+  {
+   "function": "goleSegments",
+   "input": {
+    "type": "int",
+    "value": "7"
+   },
+   "options": {
+    "minPairs": 3
+   },
+   "expected": [
+    {
+     "type": "number",
+     "text": "000007",
+     "value": "7",
+     "integer": "000007",
+     "separator": "",
+     "fraction": "",
+     "pairs": [
+      "00",
+      "00",
+      "07"
+     ],
+     "integerPairs": 3,
+     "padLeft": 5,
+     "padRight": 0
+    }
+   ]
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "string",
+    "value": "9:5"
+   },
+   "options": {
+    "minPairs": 2
+   },
+   "expected": "0009:0005"
+  },
+  {
+   "function": "toGolePua",
+   "input": {
+    "type": "string",
+    "value": "9:5"
+   },
+   "options": {
+    "minPairs": 2
+   },
+   "expected": ":"
+  },
+  {
+   "function": "goleSegments",
+   "input": {
+    "type": "string",
+    "value": "9:5"
+   },
+   "options": {
+    "minPairs": 2
+   },
+   "expected": [
+    {
+     "type": "number",
+     "text": "0009",
+     "value": "9",
+     "integer": "0009",
+     "separator": "",
+     "fraction": "",
+     "pairs": [
+      "00",
+      "09"
+     ],
+     "integerPairs": 2,
+     "padLeft": 3,
+     "padRight": 0
+    },
+    {
+     "type": "text",
+     "text": ":"
+    },
+    {
+     "type": "number",
+     "text": "0005",
+     "value": "5",
+     "integer": "0005",
+     "separator": "",
+     "fraction": "",
+     "pairs": [
+      "00",
+      "05"
+     ],
+     "integerPairs": 2,
+     "padLeft": 3,
+     "padRight": 0
+    }
+   ]
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "double",
+    "value": "1.5"
+   },
+   "options": {
+    "minPairs": 2
+   },
+   "expected": "0001.50"
+  },
+  {
+   "function": "toGolePua",
+   "input": {
+    "type": "double",
+    "value": "1.5"
+   },
+   "options": {
+    "minPairs": 2
+   },
+   "expected": "."
+  },
+  {
+   "function": "goleSegments",
+   "input": {
+    "type": "double",
+    "value": "1.5"
+   },
+   "options": {
+    "minPairs": 2
+   },
+   "expected": [
+    {
+     "type": "number",
+     "text": "0001.50",
+     "value": "1.5",
+     "integer": "0001",
+     "separator": ".",
+     "fraction": "50",
+     "pairs": [
+      "00",
+      "01",
+      "50"
+     ],
+     "integerPairs": 2,
+     "padLeft": 3,
+     "padRight": 1
+    }
+   ]
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "string",
+    "value": "20/11/2026"
+   },
+   "options": {},
+   "expected": "20/11/2026"
+  },
+  {
+   "function": "toGolePua",
+   "input": {
+    "type": "string",
+    "value": "20/11/2026"
+   },
+   "options": {},
+   "expected": "//"
+  },
+  {
+   "function": "goleLabel",
+   "input": {
+    "type": "string",
+    "value": "20/11/2026"
+   },
+   "options": {},
+   "expected": "20/11/2026"
+  },
+  {
+   "function": "golePairs",
+   "input": {
+    "type": "string",
+    "value": "20/11/2026"
+   },
+   "options": {},
+   "expected": [
+    "20",
+    "11",
+    "20",
+    "26"
+   ]
+  },
+  {
+   "function": "goleCount",
+   "input": {
+    "type": "string",
+    "value": "20/11/2026"
+   },
+   "options": {},
+   "expected": 4
+  },
+  {
+   "function": "goleSegments",
+   "input": {
+    "type": "string",
+    "value": "20/11/2026"
+   },
+   "options": {},
+   "expected": [
+    {
+     "type": "number",
+     "text": "20",
+     "value": "20",
+     "integer": "20",
+     "separator": "",
+     "fraction": "",
+     "pairs": [
+      "20"
+     ],
+     "integerPairs": 1,
+     "padLeft": 0,
+     "padRight": 0
+    },
+    {
+     "type": "text",
+     "text": "/"
+    },
+    {
+     "type": "number",
+     "text": "11",
+     "value": "11",
+     "integer": "11",
+     "separator": "",
+     "fraction": "",
+     "pairs": [
+      "11"
+     ],
+     "integerPairs": 1,
+     "padLeft": 0,
+     "padRight": 0
+    },
+    {
+     "type": "text",
+     "text": "/"
+    },
+    {
+     "type": "number",
+     "text": "2026",
+     "value": "2026",
+     "integer": "2026",
+     "separator": "",
+     "fraction": "",
+     "pairs": [
+      "20",
+      "26"
+     ],
+     "integerPairs": 2,
+     "padLeft": 0,
+     "padRight": 0
+    }
+   ]
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "string",
+    "value": "1/5/2026"
+   },
+   "options": {},
+   "expected": "01/05/2026"
+  },
+  {
+   "function": "toGolePua",
+   "input": {
+    "type": "string",
+    "value": "1/5/2026"
+   },
+   "options": {},
+   "expected": "//"
+  },
+  {
+   "function": "goleLabel",
+   "input": {
+    "type": "string",
+    "value": "1/5/2026"
+   },
+   "options": {},
+   "expected": "1/5/2026"
+  },
+  {
+   "function": "golePairs",
+   "input": {
+    "type": "string",
+    "value": "1/5/2026"
+   },
+   "options": {},
+   "expected": [
+    "01",
+    "05",
+    "20",
+    "26"
+   ]
+  },
+  {
+   "function": "goleCount",
+   "input": {
+    "type": "string",
+    "value": "1/5/2026"
+   },
+   "options": {},
+   "expected": 4
+  },
+  {
+   "function": "goleSegments",
+   "input": {
+    "type": "string",
+    "value": "1/5/2026"
+   },
+   "options": {},
+   "expected": [
+    {
+     "type": "number",
+     "text": "01",
+     "value": "1",
+     "integer": "01",
+     "separator": "",
+     "fraction": "",
+     "pairs": [
+      "01"
+     ],
+     "integerPairs": 1,
+     "padLeft": 1,
+     "padRight": 0
+    },
+    {
+     "type": "text",
+     "text": "/"
+    },
+    {
+     "type": "number",
+     "text": "05",
+     "value": "5",
+     "integer": "05",
+     "separator": "",
+     "fraction": "",
+     "pairs": [
+      "05"
+     ],
+     "integerPairs": 1,
+     "padLeft": 1,
+     "padRight": 0
+    },
+    {
+     "type": "text",
+     "text": "/"
+    },
+    {
+     "type": "number",
+     "text": "2026",
+     "value": "2026",
+     "integer": "2026",
+     "separator": "",
+     "fraction": "",
+     "pairs": [
+      "20",
+      "26"
+     ],
+     "integerPairs": 2,
+     "padLeft": 0,
+     "padRight": 0
+    }
+   ]
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "string",
+    "value": "12:05:09"
+   },
+   "options": {},
+   "expected": "12:05:09"
+  },
+  {
+   "function": "toGolePua",
+   "input": {
+    "type": "string",
+    "value": "12:05:09"
+   },
+   "options": {},
+   "expected": "::"
+  },
+  {
+   "function": "goleLabel",
+   "input": {
+    "type": "string",
+    "value": "12:05:09"
+   },
+   "options": {},
+   "expected": "12:05:09"
+  },
+  {
+   "function": "golePairs",
+   "input": {
+    "type": "string",
+    "value": "12:05:09"
+   },
+   "options": {},
+   "expected": [
+    "12",
+    "05",
+    "09"
+   ]
+  },
+  {
+   "function": "goleCount",
+   "input": {
+    "type": "string",
+    "value": "12:05:09"
+   },
+   "options": {},
+   "expected": 3
+  },
+  {
+   "function": "goleSegments",
+   "input": {
+    "type": "string",
+    "value": "12:05:09"
+   },
+   "options": {},
+   "expected": [
+    {
+     "type": "number",
+     "text": "12",
+     "value": "12",
+     "integer": "12",
+     "separator": "",
+     "fraction": "",
+     "pairs": [
+      "12"
+     ],
+     "integerPairs": 1,
+     "padLeft": 0,
+     "padRight": 0
+    },
+    {
+     "type": "text",
+     "text": ":"
+    },
+    {
+     "type": "number",
+     "text": "05",
+     "value": "05",
+     "integer": "05",
+     "separator": "",
+     "fraction": "",
+     "pairs": [
+      "05"
+     ],
+     "integerPairs": 1,
+     "padLeft": 0,
+     "padRight": 0
+    },
+    {
+     "type": "text",
+     "text": ":"
+    },
+    {
+     "type": "number",
+     "text": "09",
+     "value": "09",
+     "integer": "09",
+     "separator": "",
+     "fraction": "",
+     "pairs": [
+      "09"
+     ],
+     "integerPairs": 1,
+     "padLeft": 0,
+     "padRight": 0
+    }
+   ]
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "string",
+    "value": "9:5"
+   },
+   "options": {},
+   "expected": "09:05"
+  },
+  {
+   "function": "toGolePua",
+   "input": {
+    "type": "string",
+    "value": "9:5"
+   },
+   "options": {},
+   "expected": ":"
+  },
+  {
+   "function": "goleLabel",
+   "input": {
+    "type": "string",
+    "value": "9:5"
+   },
+   "options": {},
+   "expected": "9:5"
+  },
+  {
+   "function": "golePairs",
+   "input": {
+    "type": "string",
+    "value": "9:5"
+   },
+   "options": {},
+   "expected": [
+    "09",
+    "05"
+   ]
+  },
+  {
+   "function": "goleCount",
+   "input": {
+    "type": "string",
+    "value": "9:5"
+   },
+   "options": {},
+   "expected": 2
+  },
+  {
+   "function": "goleSegments",
+   "input": {
+    "type": "string",
+    "value": "9:5"
+   },
+   "options": {},
+   "expected": [
+    {
+     "type": "number",
+     "text": "09",
+     "value": "9",
+     "integer": "09",
+     "separator": "",
+     "fraction": "",
+     "pairs": [
+      "09"
+     ],
+     "integerPairs": 1,
+     "padLeft": 1,
+     "padRight": 0
+    },
+    {
+     "type": "text",
+     "text": ":"
+    },
+    {
+     "type": "number",
+     "text": "05",
+     "value": "5",
+     "integer": "05",
+     "separator": "",
+     "fraction": "",
+     "pairs": [
+      "05"
+     ],
+     "integerPairs": 1,
+     "padLeft": 1,
+     "padRight": 0
+    }
+   ]
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "string",
+    "value": "−4.5 °C"
+   },
+   "options": {},
+   "expected": "−04.50 °C"
+  },
+  {
+   "function": "toGolePua",
+   "input": {
+    "type": "string",
+    "value": "−4.5 °C"
+   },
+   "options": {},
+   "expected": "−. °C"
+  },
+  {
+   "function": "goleLabel",
+   "input": {
+    "type": "string",
+    "value": "−4.5 °C"
+   },
+   "options": {},
+   "expected": "−4.5 °C"
+  },
+  {
+   "function": "golePairs",
+   "input": {
+    "type": "string",
+    "value": "−4.5 °C"
+   },
+   "options": {},
+   "expected": [
+    "04",
+    "50"
+   ]
+  },
+  {
+   "function": "goleCount",
+   "input": {
+    "type": "string",
+    "value": "−4.5 °C"
+   },
+   "options": {},
+   "expected": 2
+  },
+  {
+   "function": "goleSegments",
+   "input": {
+    "type": "string",
+    "value": "−4.5 °C"
+   },
+   "options": {},
+   "expected": [
+    {
+     "type": "text",
+     "text": "−"
+    },
+    {
+     "type": "number",
+     "text": "04.50",
+     "value": "4.5",
+     "integer": "04",
+     "separator": ".",
+     "fraction": "50",
+     "pairs": [
+      "04",
+      "50"
+     ],
+     "integerPairs": 1,
+     "padLeft": 1,
+     "padRight": 1
+    },
+    {
+     "type": "text",
+     "text": " °C"
+    }
+   ]
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "string",
+    "value": "Bill 5055-002347"
+   },
+   "options": {},
+   "expected": "Bill 5055-002347"
+  },
+  {
+   "function": "toGolePua",
+   "input": {
+    "type": "string",
+    "value": "Bill 5055-002347"
+   },
+   "options": {},
+   "expected": "Bill -"
+  },
+  {
+   "function": "goleLabel",
+   "input": {
+    "type": "string",
+    "value": "Bill 5055-002347"
+   },
+   "options": {},
+   "expected": "Bill 5055-002347"
+  },
+  {
+   "function": "golePairs",
+   "input": {
+    "type": "string",
+    "value": "Bill 5055-002347"
+   },
+   "options": {},
+   "expected": [
+    "50",
+    "55",
+    "00",
+    "23",
+    "47"
+   ]
+  },
+  {
+   "function": "goleCount",
+   "input": {
+    "type": "string",
+    "value": "Bill 5055-002347"
+   },
+   "options": {},
+   "expected": 5
+  },
+  {
+   "function": "goleSegments",
+   "input": {
+    "type": "string",
+    "value": "Bill 5055-002347"
+   },
+   "options": {},
+   "expected": [
+    {
+     "type": "text",
+     "text": "Bill "
+    },
+    {
+     "type": "number",
+     "text": "5055",
+     "value": "5055",
+     "integer": "5055",
+     "separator": "",
+     "fraction": "",
+     "pairs": [
+      "50",
+      "55"
+     ],
+     "integerPairs": 2,
+     "padLeft": 0,
+     "padRight": 0
+    },
+    {
+     "type": "text",
+     "text": "-"
+    },
+    {
+     "type": "number",
+     "text": "002347",
+     "value": "002347",
+     "integer": "002347",
+     "separator": "",
+     "fraction": "",
+     "pairs": [
+      "00",
+      "23",
+      "47"
+     ],
+     "integerPairs": 3,
+     "padLeft": 0,
+     "padRight": 0
+    }
+   ]
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "string",
+    "value": "Bill 505-2347"
+   },
+   "options": {},
+   "expected": "Bill 0505-2347"
+  },
+  {
+   "function": "toGolePua",
+   "input": {
+    "type": "string",
+    "value": "Bill 505-2347"
+   },
+   "options": {},
+   "expected": "Bill -"
+  },
+  {
+   "function": "goleLabel",
+   "input": {
+    "type": "string",
+    "value": "Bill 505-2347"
+   },
+   "options": {},
+   "expected": "Bill 505-2347"
+  },
+  {
+   "function": "golePairs",
+   "input": {
+    "type": "string",
+    "value": "Bill 505-2347"
+   },
+   "options": {},
+   "expected": [
+    "05",
+    "05",
+    "23",
+    "47"
+   ]
+  },
+  {
+   "function": "goleCount",
+   "input": {
+    "type": "string",
+    "value": "Bill 505-2347"
+   },
+   "options": {},
+   "expected": 4
+  },
+  {
+   "function": "goleSegments",
+   "input": {
+    "type": "string",
+    "value": "Bill 505-2347"
+   },
+   "options": {},
+   "expected": [
+    {
+     "type": "text",
+     "text": "Bill "
+    },
+    {
+     "type": "number",
+     "text": "0505",
+     "value": "505",
+     "integer": "0505",
+     "separator": "",
+     "fraction": "",
+     "pairs": [
+      "05",
+      "05"
+     ],
+     "integerPairs": 2,
+     "padLeft": 1,
+     "padRight": 0
+    },
+    {
+     "type": "text",
+     "text": "-"
+    },
+    {
+     "type": "number",
+     "text": "2347",
+     "value": "2347",
+     "integer": "2347",
+     "separator": "",
+     "fraction": "",
+     "pairs": [
+      "23",
+      "47"
+     ],
+     "integerPairs": 2,
+     "padLeft": 0,
+     "padRight": 0
+    }
+   ]
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "string",
+    "value": "1.5.2026"
+   },
+   "options": {},
+   "expected": "01.05.2026"
+  },
+  {
+   "function": "toGolePua",
+   "input": {
+    "type": "string",
+    "value": "1.5.2026"
+   },
+   "options": {},
+   "expected": ".."
+  },
+  {
+   "function": "goleLabel",
+   "input": {
+    "type": "string",
+    "value": "1.5.2026"
+   },
+   "options": {},
+   "expected": "1.5.2026"
+  },
+  {
+   "function": "golePairs",
+   "input": {
+    "type": "string",
+    "value": "1.5.2026"
+   },
+   "options": {},
+   "expected": [
+    "01",
+    "05",
+    "20",
+    "26"
+   ]
+  },
+  {
+   "function": "goleCount",
+   "input": {
+    "type": "string",
+    "value": "1.5.2026"
+   },
+   "options": {},
+   "expected": 4
+  },
+  {
+   "function": "goleSegments",
+   "input": {
+    "type": "string",
+    "value": "1.5.2026"
+   },
+   "options": {},
+   "expected": [
+    {
+     "type": "number",
+     "text": "01",
+     "value": "1",
+     "integer": "01",
+     "separator": "",
+     "fraction": "",
+     "pairs": [
+      "01"
+     ],
+     "integerPairs": 1,
+     "padLeft": 1,
+     "padRight": 0
+    },
+    {
+     "type": "text",
+     "text": "."
+    },
+    {
+     "type": "number",
+     "text": "05",
+     "value": "5",
+     "integer": "05",
+     "separator": "",
+     "fraction": "",
+     "pairs": [
+      "05"
+     ],
+     "integerPairs": 1,
+     "padLeft": 1,
+     "padRight": 0
+    },
+    {
+     "type": "text",
+     "text": "."
+    },
+    {
+     "type": "number",
+     "text": "2026",
+     "value": "2026",
+     "integer": "2026",
+     "separator": "",
+     "fraction": "",
+     "pairs": [
+      "20",
+      "26"
+     ],
+     "integerPairs": 2,
+     "padLeft": 0,
+     "padRight": 0
+    }
+   ]
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "string",
+    "value": "192.168.1.1"
+   },
+   "options": {},
+   "expected": "0192.0168.01.01"
+  },
+  {
+   "function": "toGolePua",
+   "input": {
+    "type": "string",
+    "value": "192.168.1.1"
+   },
+   "options": {},
+   "expected": "..."
+  },
+  {
+   "function": "goleLabel",
+   "input": {
+    "type": "string",
+    "value": "192.168.1.1"
+   },
+   "options": {},
+   "expected": "192.168.1.1"
+  },
+  {
+   "function": "golePairs",
+   "input": {
+    "type": "string",
+    "value": "192.168.1.1"
+   },
+   "options": {},
+   "expected": [
+    "01",
+    "92",
+    "01",
+    "68",
+    "01",
+    "01"
+   ]
+  },
+  {
+   "function": "goleCount",
+   "input": {
+    "type": "string",
+    "value": "192.168.1.1"
+   },
+   "options": {},
+   "expected": 6
+  },
+  {
+   "function": "goleSegments",
+   "input": {
+    "type": "string",
+    "value": "192.168.1.1"
+   },
+   "options": {},
+   "expected": [
+    {
+     "type": "number",
+     "text": "0192",
+     "value": "192",
+     "integer": "0192",
+     "separator": "",
+     "fraction": "",
+     "pairs": [
+      "01",
+      "92"
+     ],
+     "integerPairs": 2,
+     "padLeft": 1,
+     "padRight": 0
+    },
+    {
+     "type": "text",
+     "text": "."
+    },
+    {
+     "type": "number",
+     "text": "0168",
+     "value": "168",
+     "integer": "0168",
+     "separator": "",
+     "fraction": "",
+     "pairs": [
+      "01",
+      "68"
+     ],
+     "integerPairs": 2,
+     "padLeft": 1,
+     "padRight": 0
+    },
+    {
+     "type": "text",
+     "text": "."
+    },
+    {
+     "type": "number",
+     "text": "01",
+     "value": "1",
+     "integer": "01",
+     "separator": "",
+     "fraction": "",
+     "pairs": [
+      "01"
+     ],
+     "integerPairs": 1,
+     "padLeft": 1,
+     "padRight": 0
+    },
+    {
+     "type": "text",
+     "text": "."
+    },
+    {
+     "type": "number",
+     "text": "01",
+     "value": "1",
+     "integer": "01",
+     "separator": "",
+     "fraction": "",
+     "pairs": [
+      "01"
+     ],
+     "integerPairs": 1,
+     "padLeft": 1,
+     "padRight": 0
+    }
+   ]
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "string",
+    "value": "10, 20"
+   },
+   "options": {},
+   "expected": "10, 20"
+  },
+  {
+   "function": "toGolePua",
+   "input": {
+    "type": "string",
+    "value": "10, 20"
+   },
+   "options": {},
+   "expected": ", "
+  },
+  {
+   "function": "goleLabel",
+   "input": {
+    "type": "string",
+    "value": "10, 20"
+   },
+   "options": {},
+   "expected": "10, 20"
+  },
+  {
+   "function": "golePairs",
+   "input": {
+    "type": "string",
+    "value": "10, 20"
+   },
+   "options": {},
+   "expected": [
+    "10",
+    "20"
+   ]
+  },
+  {
+   "function": "goleCount",
+   "input": {
+    "type": "string",
+    "value": "10, 20"
+   },
+   "options": {},
+   "expected": 2
+  },
+  {
+   "function": "goleSegments",
+   "input": {
+    "type": "string",
+    "value": "10, 20"
+   },
+   "options": {},
+   "expected": [
+    {
+     "type": "number",
+     "text": "10",
+     "value": "10",
+     "integer": "10",
+     "separator": "",
+     "fraction": "",
+     "pairs": [
+      "10"
+     ],
+     "integerPairs": 1,
+     "padLeft": 0,
+     "padRight": 0
+    },
+    {
+     "type": "text",
+     "text": ", "
+    },
+    {
+     "type": "number",
+     "text": "20",
+     "value": "20",
+     "integer": "20",
+     "separator": "",
+     "fraction": "",
+     "pairs": [
+      "20"
+     ],
+     "integerPairs": 1,
+     "padLeft": 0,
+     "padRight": 0
+    }
+   ]
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "string",
+    "value": "1, 2 and 3.5%"
+   },
+   "options": {},
+   "expected": "01, 02 and 03.50%"
+  },
+  {
+   "function": "toGolePua",
+   "input": {
+    "type": "string",
+    "value": "1, 2 and 3.5%"
+   },
+   "options": {},
+   "expected": ",  and .%"
+  },
+  {
+   "function": "goleLabel",
+   "input": {
+    "type": "string",
+    "value": "1, 2 and 3.5%"
+   },
+   "options": {},
+   "expected": "1, 2 and 3.5%"
+  },
+  {
+   "function": "golePairs",
+   "input": {
+    "type": "string",
+    "value": "1, 2 and 3.5%"
+   },
+   "options": {},
+   "expected": [
+    "01",
+    "02",
+    "03",
+    "50"
+   ]
+  },
+  {
+   "function": "goleCount",
+   "input": {
+    "type": "string",
+    "value": "1, 2 and 3.5%"
+   },
+   "options": {},
+   "expected": 4
+  },
+  {
+   "function": "goleSegments",
+   "input": {
+    "type": "string",
+    "value": "1, 2 and 3.5%"
+   },
+   "options": {},
+   "expected": [
+    {
+     "type": "number",
+     "text": "01",
+     "value": "1",
+     "integer": "01",
+     "separator": "",
+     "fraction": "",
+     "pairs": [
+      "01"
+     ],
+     "integerPairs": 1,
+     "padLeft": 1,
+     "padRight": 0
+    },
+    {
+     "type": "text",
+     "text": ", "
+    },
+    {
+     "type": "number",
+     "text": "02",
+     "value": "2",
+     "integer": "02",
+     "separator": "",
+     "fraction": "",
+     "pairs": [
+      "02"
+     ],
+     "integerPairs": 1,
+     "padLeft": 1,
+     "padRight": 0
+    },
+    {
+     "type": "text",
+     "text": " and "
+    },
+    {
+     "type": "number",
+     "text": "03.50",
+     "value": "3.5",
+     "integer": "03",
+     "separator": ".",
+     "fraction": "50",
+     "pairs": [
+      "03",
+      "50"
+     ],
+     "integerPairs": 1,
+     "padLeft": 1,
+     "padRight": 1
+    },
+    {
+     "type": "text",
+     "text": "%"
+    }
+   ]
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "string",
+    "value": "no digits"
+   },
+   "options": {},
+   "expected": "no digits"
+  },
+  {
+   "function": "toGolePua",
+   "input": {
+    "type": "string",
+    "value": "no digits"
+   },
+   "options": {},
+   "expected": "no digits"
+  },
+  {
+   "function": "goleLabel",
+   "input": {
+    "type": "string",
+    "value": "no digits"
+   },
+   "options": {},
+   "expected": "no digits"
+  },
+  {
+   "function": "golePairs",
+   "input": {
+    "type": "string",
+    "value": "no digits"
+   },
+   "options": {},
+   "expected": []
+  },
+  {
+   "function": "goleCount",
+   "input": {
+    "type": "string",
+    "value": "no digits"
+   },
+   "options": {},
+   "expected": 0
+  },
+  {
+   "function": "goleSegments",
+   "input": {
+    "type": "string",
+    "value": "no digits"
+   },
+   "options": {},
+   "expected": [
+    {
+     "type": "text",
+     "text": "no digits"
+    }
+   ]
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "string",
+    "value": ""
+   },
+   "options": {},
+   "expected": ""
+  },
+  {
+   "function": "toGolePua",
+   "input": {
+    "type": "string",
+    "value": ""
+   },
+   "options": {},
+   "expected": ""
+  },
+  {
+   "function": "goleLabel",
+   "input": {
+    "type": "string",
+    "value": ""
+   },
+   "options": {},
+   "expected": ""
+  },
+  {
+   "function": "golePairs",
+   "input": {
+    "type": "string",
+    "value": ""
+   },
+   "options": {},
+   "expected": []
+  },
+  {
+   "function": "goleCount",
+   "input": {
+    "type": "string",
+    "value": ""
+   },
+   "options": {},
+   "expected": 0
+  },
+  {
+   "function": "goleSegments",
+   "input": {
+    "type": "string",
+    "value": ""
+   },
+   "options": {},
+   "expected": []
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "string",
+    "value": "20/11/2026 9:05"
+   },
+   "options": {},
+   "expected": "20/11/2026 09:05"
+  },
+  {
+   "function": "toGolePua",
+   "input": {
+    "type": "string",
+    "value": "20/11/2026 9:05"
+   },
+   "options": {},
+   "expected": "// :"
+  },
+  {
+   "function": "goleLabel",
+   "input": {
+    "type": "string",
+    "value": "20/11/2026 9:05"
+   },
+   "options": {},
+   "expected": "20/11/2026 9:05"
+  },
+  {
+   "function": "golePairs",
+   "input": {
+    "type": "string",
+    "value": "20/11/2026 9:05"
+   },
+   "options": {},
+   "expected": [
+    "20",
+    "11",
+    "20",
+    "26",
+    "09",
+    "05"
+   ]
+  },
+  {
+   "function": "goleCount",
+   "input": {
+    "type": "string",
+    "value": "20/11/2026 9:05"
+   },
+   "options": {},
+   "expected": 6
+  },
+  {
+   "function": "goleSegments",
+   "input": {
+    "type": "string",
+    "value": "20/11/2026 9:05"
+   },
+   "options": {},
+   "expected": [
+    {
+     "type": "number",
+     "text": "20",
+     "value": "20",
+     "integer": "20",
+     "separator": "",
+     "fraction": "",
+     "pairs": [
+      "20"
+     ],
+     "integerPairs": 1,
+     "padLeft": 0,
+     "padRight": 0
+    },
+    {
+     "type": "text",
+     "text": "/"
+    },
+    {
+     "type": "number",
+     "text": "11",
+     "value": "11",
+     "integer": "11",
+     "separator": "",
+     "fraction": "",
+     "pairs": [
+      "11"
+     ],
+     "integerPairs": 1,
+     "padLeft": 0,
+     "padRight": 0
+    },
+    {
+     "type": "text",
+     "text": "/"
+    },
+    {
+     "type": "number",
+     "text": "2026",
+     "value": "2026",
+     "integer": "2026",
+     "separator": "",
+     "fraction": "",
+     "pairs": [
+      "20",
+      "26"
+     ],
+     "integerPairs": 2,
+     "padLeft": 0,
+     "padRight": 0
+    },
+    {
+     "type": "text",
+     "text": " "
+    },
+    {
+     "type": "number",
+     "text": "09",
+     "value": "9",
+     "integer": "09",
+     "separator": "",
+     "fraction": "",
+     "pairs": [
+      "09"
+     ],
+     "integerPairs": 1,
+     "padLeft": 1,
+     "padRight": 0
+    },
+    {
+     "type": "text",
+     "text": ":"
+    },
+    {
+     "type": "number",
+     "text": "05",
+     "value": "05",
+     "integer": "05",
+     "separator": "",
+     "fraction": "",
+     "pairs": [
+      "05"
+     ],
+     "integerPairs": 1,
+     "padLeft": 0,
+     "padRight": 0
+    }
+   ]
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "string",
+    "value": "-4.5 °C"
+   },
+   "options": {},
+   "expected": "-04.50 °C"
+  },
+  {
+   "function": "toGolePua",
+   "input": {
+    "type": "string",
+    "value": "-4.5 °C"
+   },
+   "options": {},
+   "expected": "-. °C"
+  },
+  {
+   "function": "goleLabel",
+   "input": {
+    "type": "string",
+    "value": "-4.5 °C"
+   },
+   "options": {},
+   "expected": "-4.5 °C"
+  },
+  {
+   "function": "golePairs",
+   "input": {
+    "type": "string",
+    "value": "-4.5 °C"
+   },
+   "options": {},
+   "expected": [
+    "04",
+    "50"
+   ]
+  },
+  {
+   "function": "goleCount",
+   "input": {
+    "type": "string",
+    "value": "-4.5 °C"
+   },
+   "options": {},
+   "expected": 2
+  },
+  {
+   "function": "goleSegments",
+   "input": {
+    "type": "string",
+    "value": "-4.5 °C"
+   },
+   "options": {},
+   "expected": [
+    {
+     "type": "text",
+     "text": "-"
+    },
+    {
+     "type": "number",
+     "text": "04.50",
+     "value": "4.5",
+     "integer": "04",
+     "separator": ".",
+     "fraction": "50",
+     "pairs": [
+      "04",
+      "50"
+     ],
+     "integerPairs": 1,
+     "padLeft": 1,
+     "padRight": 1
+    },
+    {
+     "type": "text",
+     "text": " °C"
+    }
+   ]
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "string",
+    "value": "a 1 b"
+   },
+   "options": {},
+   "expected": "a 01 b"
+  },
+  {
+   "function": "toGolePua",
+   "input": {
+    "type": "string",
+    "value": "a 1 b"
+   },
+   "options": {},
+   "expected": "a  b"
+  },
+  {
+   "function": "goleLabel",
+   "input": {
+    "type": "string",
+    "value": "a 1 b"
+   },
+   "options": {},
+   "expected": "a 1 b"
+  },
+  {
+   "function": "golePairs",
+   "input": {
+    "type": "string",
+    "value": "a 1 b"
+   },
+   "options": {},
+   "expected": [
+    "01"
+   ]
+  },
+  {
+   "function": "goleCount",
+   "input": {
+    "type": "string",
+    "value": "a 1 b"
+   },
+   "options": {},
+   "expected": 1
+  },
+  {
+   "function": "goleSegments",
+   "input": {
+    "type": "string",
+    "value": "a 1 b"
+   },
+   "options": {},
+   "expected": [
+    {
+     "type": "text",
+     "text": "a "
+    },
+    {
+     "type": "number",
+     "text": "01",
+     "value": "1",
+     "integer": "01",
+     "separator": "",
+     "fraction": "",
+     "pairs": [
+      "01"
+     ],
+     "integerPairs": 1,
+     "padLeft": 1,
+     "padRight": 0
+    },
+    {
+     "type": "text",
+     "text": " b"
+    }
+   ]
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "string",
+    "value": "12:05"
+   },
+   "options": {},
+   "expected": "12:05"
+  },
+  {
+   "function": "toGolePua",
+   "input": {
+    "type": "string",
+    "value": "12:05"
+   },
+   "options": {},
+   "expected": ":"
+  },
+  {
+   "function": "goleLabel",
+   "input": {
+    "type": "string",
+    "value": "12:05"
+   },
+   "options": {},
+   "expected": "12:05"
+  },
+  {
+   "function": "golePairs",
+   "input": {
+    "type": "string",
+    "value": "12:05"
+   },
+   "options": {},
+   "expected": [
+    "12",
+    "05"
+   ]
+  },
+  {
+   "function": "goleCount",
+   "input": {
+    "type": "string",
+    "value": "12:05"
+   },
+   "options": {},
+   "expected": 2
+  },
+  {
+   "function": "goleSegments",
+   "input": {
+    "type": "string",
+    "value": "12:05"
+   },
+   "options": {},
+   "expected": [
+    {
+     "type": "number",
+     "text": "12",
+     "value": "12",
+     "integer": "12",
+     "separator": "",
+     "fraction": "",
+     "pairs": [
+      "12"
+     ],
+     "integerPairs": 1,
+     "padLeft": 0,
+     "padRight": 0
+    },
+    {
+     "type": "text",
+     "text": ":"
+    },
+    {
+     "type": "number",
+     "text": "05",
+     "value": "05",
+     "integer": "05",
+     "separator": "",
+     "fraction": "",
+     "pairs": [
+      "05"
+     ],
+     "integerPairs": 1,
+     "padLeft": 0,
+     "padRight": 0
+    }
+   ]
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "string",
+    "value": " 7 "
+   },
+   "options": {},
+   "expected": " 07 "
+  },
+  {
+   "function": "toGolePua",
+   "input": {
+    "type": "string",
+    "value": " 7 "
+   },
+   "options": {},
+   "expected": "  "
+  },
+  {
+   "function": "goleLabel",
+   "input": {
+    "type": "string",
+    "value": " 7 "
+   },
+   "options": {},
+   "expected": " 7 "
+  },
+  {
+   "function": "golePairs",
+   "input": {
+    "type": "string",
+    "value": " 7 "
+   },
+   "options": {},
+   "expected": [
+    "07"
+   ]
+  },
+  {
+   "function": "goleCount",
+   "input": {
+    "type": "string",
+    "value": " 7 "
+   },
+   "options": {},
+   "expected": 1
+  },
+  {
+   "function": "goleSegments",
+   "input": {
+    "type": "string",
+    "value": " 7 "
+   },
+   "options": {},
+   "expected": [
+    {
+     "type": "text",
+     "text": " "
+    },
+    {
+     "type": "number",
+     "text": "07",
+     "value": "7",
+     "integer": "07",
+     "separator": "",
+     "fraction": "",
+     "pairs": [
+      "07"
+     ],
+     "integerPairs": 1,
+     "padLeft": 1,
+     "padRight": 0
+    },
+    {
+     "type": "text",
+     "text": " "
+    }
+   ]
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "string",
+    "value": "\t12.5\n"
+   },
+   "options": {},
+   "expected": "\t12.50\n"
+  },
+  {
+   "function": "toGolePua",
+   "input": {
+    "type": "string",
+    "value": "\t12.5\n"
+   },
+   "options": {},
+   "expected": "\t.\n"
+  },
+  {
+   "function": "goleLabel",
+   "input": {
+    "type": "string",
+    "value": "\t12.5\n"
+   },
+   "options": {},
+   "expected": "\t12.5\n"
+  },
+  {
+   "function": "golePairs",
+   "input": {
+    "type": "string",
+    "value": "\t12.5\n"
+   },
+   "options": {},
+   "expected": [
+    "12",
+    "50"
+   ]
+  },
+  {
+   "function": "goleCount",
+   "input": {
+    "type": "string",
+    "value": "\t12.5\n"
+   },
+   "options": {},
+   "expected": 2
+  },
+  {
+   "function": "goleSegments",
+   "input": {
+    "type": "string",
+    "value": "\t12.5\n"
+   },
+   "options": {},
+   "expected": [
+    {
+     "type": "text",
+     "text": "\t"
+    },
+    {
+     "type": "number",
+     "text": "12.50",
+     "value": "12.5",
+     "integer": "12",
+     "separator": ".",
+     "fraction": "50",
+     "pairs": [
+      "12",
+      "50"
+     ],
+     "integerPairs": 1,
+     "padLeft": 0,
+     "padRight": 1
+    },
+    {
+     "type": "text",
+     "text": "\n"
+    }
+   ]
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "string",
+    "value": " 123 "
+   },
+   "options": {},
+   "expected": " 0123 "
+  },
+  {
+   "function": "toGolePua",
+   "input": {
+    "type": "string",
+    "value": " 123 "
+   },
+   "options": {},
+   "expected": "  "
+  },
+  {
+   "function": "goleLabel",
+   "input": {
+    "type": "string",
+    "value": " 123 "
+   },
+   "options": {},
+   "expected": " 123 "
+  },
+  {
+   "function": "golePairs",
+   "input": {
+    "type": "string",
+    "value": " 123 "
+   },
+   "options": {},
+   "expected": [
+    "01",
+    "23"
+   ]
+  },
+  {
+   "function": "goleCount",
+   "input": {
+    "type": "string",
+    "value": " 123 "
+   },
+   "options": {},
+   "expected": 2
+  },
+  {
+   "function": "goleSegments",
+   "input": {
+    "type": "string",
+    "value": " 123 "
+   },
+   "options": {},
+   "expected": [
+    {
+     "type": "text",
+     "text": " "
+    },
+    {
+     "type": "number",
+     "text": "0123",
+     "value": "123",
+     "integer": "0123",
+     "separator": "",
+     "fraction": "",
+     "pairs": [
+      "01",
+      "23"
+     ],
+     "integerPairs": 2,
+     "padLeft": 1,
+     "padRight": 0
+    },
+    {
+     "type": "text",
+     "text": " "
+    }
+   ]
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "string",
+    "value": "Total 1,234.5 kg"
+   },
+   "options": {},
+   "expected": "Total 01,0234.50 kg"
+  },
+  {
+   "function": "toGolePua",
+   "input": {
+    "type": "string",
+    "value": "Total 1,234.5 kg"
+   },
+   "options": {},
+   "expected": "Total ,. kg"
+  },
+  {
+   "function": "goleLabel",
+   "input": {
+    "type": "string",
+    "value": "Total 1,234.5 kg"
+   },
+   "options": {},
+   "expected": "Total 1,234.5 kg"
+  },
+  {
+   "function": "golePairs",
+   "input": {
+    "type": "string",
+    "value": "Total 1,234.5 kg"
+   },
+   "options": {},
+   "expected": [
+    "01",
+    "02",
+    "34",
+    "50"
+   ]
+  },
+  {
+   "function": "goleCount",
+   "input": {
+    "type": "string",
+    "value": "Total 1,234.5 kg"
+   },
+   "options": {},
+   "expected": 4
+  },
+  {
+   "function": "goleSegments",
+   "input": {
+    "type": "string",
+    "value": "Total 1,234.5 kg"
+   },
+   "options": {},
+   "expected": [
+    {
+     "type": "text",
+     "text": "Total "
+    },
+    {
+     "type": "number",
+     "text": "01",
+     "value": "1",
+     "integer": "01",
+     "separator": "",
+     "fraction": "",
+     "pairs": [
+      "01"
+     ],
+     "integerPairs": 1,
+     "padLeft": 1,
+     "padRight": 0
+    },
+    {
+     "type": "text",
+     "text": ","
+    },
+    {
+     "type": "number",
+     "text": "0234.50",
+     "value": "234.5",
+     "integer": "0234",
+     "separator": ".",
+     "fraction": "50",
+     "pairs": [
+      "02",
+      "34",
+      "50"
+     ],
+     "integerPairs": 2,
+     "padLeft": 1,
+     "padRight": 1
+    },
+    {
+     "type": "text",
+     "text": " kg"
+    }
+   ]
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "string",
+    "value": "v1.5"
+   },
+   "options": {},
+   "expected": "v01.50"
+  },
+  {
+   "function": "toGolePua",
+   "input": {
+    "type": "string",
+    "value": "v1.5"
+   },
+   "options": {},
+   "expected": "v."
+  },
+  {
+   "function": "goleLabel",
+   "input": {
+    "type": "string",
+    "value": "v1.5"
+   },
+   "options": {},
+   "expected": "v1.5"
+  },
+  {
+   "function": "golePairs",
+   "input": {
+    "type": "string",
+    "value": "v1.5"
+   },
+   "options": {},
+   "expected": [
+    "01",
+    "50"
+   ]
+  },
+  {
+   "function": "goleCount",
+   "input": {
+    "type": "string",
+    "value": "v1.5"
+   },
+   "options": {},
+   "expected": 2
+  },
+  {
+   "function": "goleSegments",
+   "input": {
+    "type": "string",
+    "value": "v1.5"
+   },
+   "options": {},
+   "expected": [
+    {
+     "type": "text",
+     "text": "v"
+    },
+    {
+     "type": "number",
+     "text": "01.50",
+     "value": "1.5",
+     "integer": "01",
+     "separator": ".",
+     "fraction": "50",
+     "pairs": [
+      "01",
+      "50"
+     ],
+     "integerPairs": 1,
+     "padLeft": 1,
+     "padRight": 1
+    }
+   ]
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "string",
+    "value": "x.5"
+   },
+   "options": {},
+   "expected": "x.05"
+  },
+  {
+   "function": "toGolePua",
+   "input": {
+    "type": "string",
+    "value": "x.5"
+   },
+   "options": {},
+   "expected": "x."
+  },
+  {
+   "function": "goleLabel",
+   "input": {
+    "type": "string",
+    "value": "x.5"
+   },
+   "options": {},
+   "expected": "x.5"
+  },
+  {
+   "function": "golePairs",
+   "input": {
+    "type": "string",
+    "value": "x.5"
+   },
+   "options": {},
+   "expected": [
+    "05"
+   ]
+  },
+  {
+   "function": "goleCount",
+   "input": {
+    "type": "string",
+    "value": "x.5"
+   },
+   "options": {},
+   "expected": 1
+  },
+  {
+   "function": "goleSegments",
+   "input": {
+    "type": "string",
+    "value": "x.5"
+   },
+   "options": {},
+   "expected": [
+    {
+     "type": "text",
+     "text": "x."
+    },
+    {
+     "type": "number",
+     "text": "05",
+     "value": "5",
+     "integer": "05",
+     "separator": "",
+     "fraction": "",
+     "pairs": [
+      "05"
+     ],
+     "integerPairs": 1,
+     "padLeft": 1,
+     "padRight": 0
+    }
+   ]
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "string",
+    "value": "5."
+   },
+   "options": {},
+   "expected": "05"
+  },
+  {
+   "function": "toGolePua",
+   "input": {
+    "type": "string",
+    "value": "5."
+   },
+   "options": {},
+   "expected": ""
+  },
+  {
+   "function": "goleLabel",
+   "input": {
+    "type": "string",
+    "value": "5."
+   },
+   "options": {},
+   "expected": "5."
+  },
+  {
+   "function": "golePairs",
+   "input": {
+    "type": "string",
+    "value": "5."
+   },
+   "options": {},
+   "expected": [
+    "05"
+   ]
+  },
+  {
+   "function": "goleCount",
+   "input": {
+    "type": "string",
+    "value": "5."
+   },
+   "options": {},
+   "expected": 1
+  },
+  {
+   "function": "goleSegments",
+   "input": {
+    "type": "string",
+    "value": "5."
+   },
+   "options": {},
+   "expected": [
+    {
+     "type": "number",
+     "text": "05",
+     "value": "5.",
+     "integer": "05",
+     "separator": "",
+     "fraction": "",
+     "pairs": [
+      "05"
+     ],
+     "integerPairs": 1,
+     "padLeft": 1,
+     "padRight": 0
+    }
+   ]
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "string",
+    "value": "1.2.3"
+   },
+   "options": {},
+   "expected": "01.02.03"
+  },
+  {
+   "function": "toGolePua",
+   "input": {
+    "type": "string",
+    "value": "1.2.3"
+   },
+   "options": {},
+   "expected": ".."
+  },
+  {
+   "function": "goleLabel",
+   "input": {
+    "type": "string",
+    "value": "1.2.3"
+   },
+   "options": {},
+   "expected": "1.2.3"
+  },
+  {
+   "function": "golePairs",
+   "input": {
+    "type": "string",
+    "value": "1.2.3"
+   },
+   "options": {},
+   "expected": [
+    "01",
+    "02",
+    "03"
+   ]
+  },
+  {
+   "function": "goleCount",
+   "input": {
+    "type": "string",
+    "value": "1.2.3"
+   },
+   "options": {},
+   "expected": 3
+  },
+  {
+   "function": "goleSegments",
+   "input": {
+    "type": "string",
+    "value": "1.2.3"
+   },
+   "options": {},
+   "expected": [
+    {
+     "type": "number",
+     "text": "01",
+     "value": "1",
+     "integer": "01",
+     "separator": "",
+     "fraction": "",
+     "pairs": [
+      "01"
+     ],
+     "integerPairs": 1,
+     "padLeft": 1,
+     "padRight": 0
+    },
+    {
+     "type": "text",
+     "text": "."
+    },
+    {
+     "type": "number",
+     "text": "02",
+     "value": "2",
+     "integer": "02",
+     "separator": "",
+     "fraction": "",
+     "pairs": [
+      "02"
+     ],
+     "integerPairs": 1,
+     "padLeft": 1,
+     "padRight": 0
+    },
+    {
+     "type": "text",
+     "text": "."
+    },
+    {
+     "type": "number",
+     "text": "03",
+     "value": "3",
+     "integer": "03",
+     "separator": "",
+     "fraction": "",
+     "pairs": [
+      "03"
+     ],
+     "integerPairs": 1,
+     "padLeft": 1,
+     "padRight": 0
+    }
+   ]
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "string",
+    "value": "e5"
+   },
+   "options": {},
+   "expected": "e05"
+  },
+  {
+   "function": "toGolePua",
+   "input": {
+    "type": "string",
+    "value": "e5"
+   },
+   "options": {},
+   "expected": "e"
+  },
+  {
+   "function": "goleLabel",
+   "input": {
+    "type": "string",
+    "value": "e5"
+   },
+   "options": {},
+   "expected": "e5"
+  },
+  {
+   "function": "golePairs",
+   "input": {
+    "type": "string",
+    "value": "e5"
+   },
+   "options": {},
+   "expected": [
+    "05"
+   ]
+  },
+  {
+   "function": "goleCount",
+   "input": {
+    "type": "string",
+    "value": "e5"
+   },
+   "options": {},
+   "expected": 1
+  },
+  {
+   "function": "goleSegments",
+   "input": {
+    "type": "string",
+    "value": "e5"
+   },
+   "options": {},
+   "expected": [
+    {
+     "type": "text",
+     "text": "e"
+    },
+    {
+     "type": "number",
+     "text": "05",
+     "value": "5",
+     "integer": "05",
+     "separator": "",
+     "fraction": "",
+     "pairs": [
+      "05"
+     ],
+     "integerPairs": 1,
+     "padLeft": 1,
+     "padRight": 0
+    }
+   ]
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "string",
+    "value": "."
+   },
+   "options": {},
+   "expected": "."
+  },
+  {
+   "function": "toGolePua",
+   "input": {
+    "type": "string",
+    "value": "."
+   },
+   "options": {},
+   "expected": "."
+  },
+  {
+   "function": "goleLabel",
+   "input": {
+    "type": "string",
+    "value": "."
+   },
+   "options": {},
+   "expected": "."
+  },
+  {
+   "function": "golePairs",
+   "input": {
+    "type": "string",
+    "value": "."
+   },
+   "options": {},
+   "expected": []
+  },
+  {
+   "function": "goleCount",
+   "input": {
+    "type": "string",
+    "value": "."
+   },
+   "options": {},
+   "expected": 0
+  },
+  {
+   "function": "goleSegments",
+   "input": {
+    "type": "string",
+    "value": "."
+   },
+   "options": {},
+   "expected": [
+    {
+     "type": "text",
+     "text": "."
+    }
+   ]
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "string",
+    "value": "-"
+   },
+   "options": {},
+   "expected": "-"
+  },
+  {
+   "function": "toGolePua",
+   "input": {
+    "type": "string",
+    "value": "-"
+   },
+   "options": {},
+   "expected": "-"
+  },
+  {
+   "function": "goleLabel",
+   "input": {
+    "type": "string",
+    "value": "-"
+   },
+   "options": {},
+   "expected": "-"
+  },
+  {
+   "function": "golePairs",
+   "input": {
+    "type": "string",
+    "value": "-"
+   },
+   "options": {},
+   "expected": []
+  },
+  {
+   "function": "goleCount",
+   "input": {
+    "type": "string",
+    "value": "-"
+   },
+   "options": {},
+   "expected": 0
+  },
+  {
+   "function": "goleSegments",
+   "input": {
+    "type": "string",
+    "value": "-"
+   },
+   "options": {},
+   "expected": [
+    {
+     "type": "text",
+     "text": "-"
+    }
+   ]
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "string",
+    "value": "abc"
+   },
+   "options": {},
+   "expected": "abc"
+  },
+  {
+   "function": "toGolePua",
+   "input": {
+    "type": "string",
+    "value": "abc"
+   },
+   "options": {},
+   "expected": "abc"
+  },
+  {
+   "function": "goleLabel",
+   "input": {
+    "type": "string",
+    "value": "abc"
+   },
+   "options": {},
+   "expected": "abc"
+  },
+  {
+   "function": "golePairs",
+   "input": {
+    "type": "string",
+    "value": "abc"
+   },
+   "options": {},
+   "expected": []
+  },
+  {
+   "function": "goleCount",
+   "input": {
+    "type": "string",
+    "value": "abc"
+   },
+   "options": {},
+   "expected": 0
+  },
+  {
+   "function": "goleSegments",
+   "input": {
+    "type": "string",
+    "value": "abc"
+   },
+   "options": {},
+   "expected": [
+    {
+     "type": "text",
+     "text": "abc"
+    }
+   ]
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "string",
+    "value": "Tracking 1863486135148634156"
+   },
+   "options": {},
+   "expected": "Tracking 01863486135148634156"
+  },
+  {
+   "function": "toGolePua",
+   "input": {
+    "type": "string",
+    "value": "Tracking 1863486135148634156"
+   },
+   "options": {},
+   "expected": "Tracking "
+  },
+  {
+   "function": "goleLabel",
+   "input": {
+    "type": "string",
+    "value": "Tracking 1863486135148634156"
+   },
+   "options": {},
+   "expected": "Tracking 1863486135148634156"
+  },
+  {
+   "function": "golePairs",
+   "input": {
+    "type": "string",
+    "value": "Tracking 1863486135148634156"
+   },
+   "options": {},
+   "expected": [
+    "01",
+    "86",
+    "34",
+    "86",
+    "13",
+    "51",
+    "48",
+    "63",
+    "41",
+    "56"
+   ]
+  },
+  {
+   "function": "goleCount",
+   "input": {
+    "type": "string",
+    "value": "Tracking 1863486135148634156"
+   },
+   "options": {},
+   "expected": 10
+  },
+  {
+   "function": "goleSegments",
+   "input": {
+    "type": "string",
+    "value": "Tracking 1863486135148634156"
+   },
+   "options": {},
+   "expected": [
+    {
+     "type": "text",
+     "text": "Tracking "
+    },
+    {
+     "type": "number",
+     "text": "01863486135148634156",
+     "value": "1863486135148634156",
+     "integer": "01863486135148634156",
+     "separator": "",
+     "fraction": "",
+     "pairs": [
+      "01",
+      "86",
+      "34",
+      "86",
+      "13",
+      "51",
+      "48",
+      "63",
+      "41",
+      "56"
+     ],
+     "integerPairs": 10,
+     "padLeft": 1,
+     "padRight": 0
+    }
+   ]
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "string",
+    "value": "१२३ and 45"
+   },
+   "options": {},
+   "expected": "१२३ and 45"
+  },
+  {
+   "function": "toGolePua",
+   "input": {
+    "type": "string",
+    "value": "१२३ and 45"
+   },
+   "options": {},
+   "expected": "१२३ and "
+  },
+  {
+   "function": "goleLabel",
+   "input": {
+    "type": "string",
+    "value": "१२३ and 45"
+   },
+   "options": {},
+   "expected": "१२३ and 45"
+  },
+  {
+   "function": "golePairs",
+   "input": {
+    "type": "string",
+    "value": "१२३ and 45"
+   },
+   "options": {},
+   "expected": [
+    "45"
+   ]
+  },
+  {
+   "function": "goleCount",
+   "input": {
+    "type": "string",
+    "value": "१२३ and 45"
+   },
+   "options": {},
+   "expected": 1
+  },
+  {
+   "function": "goleSegments",
+   "input": {
+    "type": "string",
+    "value": "१२३ and 45"
+   },
+   "options": {},
+   "expected": [
+    {
+     "type": "text",
+     "text": "१२३ and "
+    },
+    {
+     "type": "number",
+     "text": "45",
+     "value": "45",
+     "integer": "45",
+     "separator": "",
+     "fraction": "",
+     "pairs": [
+      "45"
+     ],
+     "integerPairs": 1,
+     "padLeft": 0,
+     "padRight": 0
+    }
+   ]
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "string",
+    "value": "Room 7B, floor 3"
+   },
+   "options": {},
+   "expected": "Room 07B, floor 03"
+  },
+  {
+   "function": "toGolePua",
+   "input": {
+    "type": "string",
+    "value": "Room 7B, floor 3"
+   },
+   "options": {},
+   "expected": "Room B, floor "
+  },
+  {
+   "function": "goleLabel",
+   "input": {
+    "type": "string",
+    "value": "Room 7B, floor 3"
+   },
+   "options": {},
+   "expected": "Room 7B, floor 3"
+  },
+  {
+   "function": "golePairs",
+   "input": {
+    "type": "string",
+    "value": "Room 7B, floor 3"
+   },
+   "options": {},
+   "expected": [
+    "07",
+    "03"
+   ]
+  },
+  {
+   "function": "goleCount",
+   "input": {
+    "type": "string",
+    "value": "Room 7B, floor 3"
+   },
+   "options": {},
+   "expected": 2
+  },
+  {
+   "function": "goleSegments",
+   "input": {
+    "type": "string",
+    "value": "Room 7B, floor 3"
+   },
+   "options": {},
+   "expected": [
+    {
+     "type": "text",
+     "text": "Room "
+    },
+    {
+     "type": "number",
+     "text": "07",
+     "value": "7",
+     "integer": "07",
+     "separator": "",
+     "fraction": "",
+     "pairs": [
+      "07"
+     ],
+     "integerPairs": 1,
+     "padLeft": 1,
+     "padRight": 0
+    },
+    {
+     "type": "text",
+     "text": "B, floor "
+    },
+    {
+     "type": "number",
+     "text": "03",
+     "value": "3",
+     "integer": "03",
+     "separator": "",
+     "fraction": "",
+     "pairs": [
+      "03"
+     ],
+     "integerPairs": 1,
+     "padLeft": 1,
+     "padRight": 0
+    }
+   ]
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "string",
+    "value": "Total 1,234.5 kg"
+   },
+   "options": {
+    "grouping": ","
+   },
+   "expected": "Total 1234.50 kg"
+  },
+  {
+   "function": "toGolePua",
+   "input": {
+    "type": "string",
+    "value": "Total 1,234.5 kg"
+   },
+   "options": {
+    "grouping": ","
+   },
+   "expected": "Total . kg"
+  },
+  {
+   "function": "goleLabel",
+   "input": {
+    "type": "string",
+    "value": "Total 1,234.5 kg"
+   },
+   "options": {
+    "grouping": ","
+   },
+   "expected": "Total 1,234.5 kg"
+  },
+  {
+   "function": "goleSegments",
+   "input": {
+    "type": "string",
+    "value": "Total 1,234.5 kg"
+   },
+   "options": {
+    "grouping": ","
+   },
+   "expected": [
+    {
+     "type": "text",
+     "text": "Total "
+    },
+    {
+     "type": "number",
+     "text": "1234.50",
+     "value": "1,234.5",
+     "integer": "1234",
+     "separator": ".",
+     "fraction": "50",
+     "pairs": [
+      "12",
+      "34",
+      "50"
+     ],
+     "integerPairs": 2,
+     "padLeft": 0,
+     "padRight": 1
+    },
+    {
+     "type": "text",
+     "text": " kg"
+    }
+   ]
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "string",
+    "value": "Rs 12,34,567 only"
+   },
+   "options": {
+    "grouping": ","
+   },
+   "expected": "Rs 01234567 only"
+  },
+  {
+   "function": "toGolePua",
+   "input": {
+    "type": "string",
+    "value": "Rs 12,34,567 only"
+   },
+   "options": {
+    "grouping": ","
+   },
+   "expected": "Rs  only"
+  },
+  {
+   "function": "goleLabel",
+   "input": {
+    "type": "string",
+    "value": "Rs 12,34,567 only"
+   },
+   "options": {
+    "grouping": ","
+   },
+   "expected": "Rs 12,34,567 only"
+  },
+  {
+   "function": "goleSegments",
+   "input": {
+    "type": "string",
+    "value": "Rs 12,34,567 only"
+   },
+   "options": {
+    "grouping": ","
+   },
+   "expected": [
+    {
+     "type": "text",
+     "text": "Rs "
+    },
+    {
+     "type": "number",
+     "text": "01234567",
+     "value": "12,34,567",
+     "integer": "01234567",
+     "separator": "",
+     "fraction": "",
+     "pairs": [
+      "01",
+      "23",
+      "45",
+      "67"
+     ],
+     "integerPairs": 4,
+     "padLeft": 1,
+     "padRight": 0
+    },
+    {
+     "type": "text",
+     "text": " only"
+    }
+   ]
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "string",
+    "value": "1,2,3 go"
+   },
+   "options": {
+    "grouping": ","
+   },
+   "expected": "01,02,03 go"
+  },
+  {
+   "function": "toGolePua",
+   "input": {
+    "type": "string",
+    "value": "1,2,3 go"
+   },
+   "options": {
+    "grouping": ","
+   },
+   "expected": ",, go"
+  },
+  {
+   "function": "goleLabel",
+   "input": {
+    "type": "string",
+    "value": "1,2,3 go"
+   },
+   "options": {
+    "grouping": ","
+   },
+   "expected": "1,2,3 go"
+  },
+  {
+   "function": "goleSegments",
+   "input": {
+    "type": "string",
+    "value": "1,2,3 go"
+   },
+   "options": {
+    "grouping": ","
+   },
+   "expected": [
+    {
+     "type": "number",
+     "text": "01",
+     "value": "1",
+     "integer": "01",
+     "separator": "",
+     "fraction": "",
+     "pairs": [
+      "01"
+     ],
+     "integerPairs": 1,
+     "padLeft": 1,
+     "padRight": 0
+    },
+    {
+     "type": "text",
+     "text": ","
+    },
+    {
+     "type": "number",
+     "text": "02",
+     "value": "2",
+     "integer": "02",
+     "separator": "",
+     "fraction": "",
+     "pairs": [
+      "02"
+     ],
+     "integerPairs": 1,
+     "padLeft": 1,
+     "padRight": 0
+    },
+    {
+     "type": "text",
+     "text": ","
+    },
+    {
+     "type": "number",
+     "text": "03",
+     "value": "3",
+     "integer": "03",
+     "separator": "",
+     "fraction": "",
+     "pairs": [
+      "03"
+     ],
+     "integerPairs": 1,
+     "padLeft": 1,
+     "padRight": 0
+    },
+    {
+     "type": "text",
+     "text": " go"
+    }
+   ]
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "string",
+    "value": "v1.5"
+   },
+   "options": {
+    "decimalSeparator": false
+   },
+   "expected": "v01.05"
+  },
+  {
+   "function": "toGolePua",
+   "input": {
+    "type": "string",
+    "value": "v1.5"
+   },
+   "options": {
+    "decimalSeparator": false
+   },
+   "expected": "v."
+  },
+  {
+   "function": "goleLabel",
+   "input": {
+    "type": "string",
+    "value": "v1.5"
+   },
+   "options": {
+    "decimalSeparator": false
+   },
+   "expected": "v1.5"
+  },
+  {
+   "function": "goleSegments",
+   "input": {
+    "type": "string",
+    "value": "v1.5"
+   },
+   "options": {
+    "decimalSeparator": false
+   },
+   "expected": [
+    {
+     "type": "text",
+     "text": "v"
+    },
+    {
+     "type": "number",
+     "text": "01",
+     "value": "1",
+     "integer": "01",
+     "separator": "",
+     "fraction": "",
+     "pairs": [
+      "01"
+     ],
+     "integerPairs": 1,
+     "padLeft": 1,
+     "padRight": 0
+    },
+    {
+     "type": "text",
+     "text": "."
+    },
+    {
+     "type": "number",
+     "text": "05",
+     "value": "5",
+     "integer": "05",
+     "separator": "",
+     "fraction": "",
+     "pairs": [
+      "05"
+     ],
+     "integerPairs": 1,
+     "padLeft": 1,
+     "padRight": 0
+    }
+   ]
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "string",
+    "value": "3,5 kg"
+   },
+   "options": {
+    "decimalSeparator": ","
+   },
+   "expected": "03,50 kg"
+  },
+  {
+   "function": "toGolePua",
+   "input": {
+    "type": "string",
+    "value": "3,5 kg"
+   },
+   "options": {
+    "decimalSeparator": ","
+   },
+   "expected": ", kg"
+  },
+  {
+   "function": "goleLabel",
+   "input": {
+    "type": "string",
+    "value": "3,5 kg"
+   },
+   "options": {
+    "decimalSeparator": ","
+   },
+   "expected": "3,5 kg"
+  },
+  {
+   "function": "goleSegments",
+   "input": {
+    "type": "string",
+    "value": "3,5 kg"
+   },
+   "options": {
+    "decimalSeparator": ","
+   },
+   "expected": [
+    {
+     "type": "number",
+     "text": "03,50",
+     "value": "3,5",
+     "integer": "03",
+     "separator": ",",
+     "fraction": "50",
+     "pairs": [
+      "03",
+      "50"
+     ],
+     "integerPairs": 1,
+     "padLeft": 1,
+     "padRight": 1
+    },
+    {
+     "type": "text",
+     "text": " kg"
+    }
+   ]
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "string",
+    "value": "1.234,5 kg"
+   },
+   "options": {
+    "decimalSeparator": ",",
+    "grouping": "."
+   },
+   "expected": "1234,50 kg"
+  },
+  {
+   "function": "toGolePua",
+   "input": {
+    "type": "string",
+    "value": "1.234,5 kg"
+   },
+   "options": {
+    "decimalSeparator": ",",
+    "grouping": "."
+   },
+   "expected": ", kg"
+  },
+  {
+   "function": "goleLabel",
+   "input": {
+    "type": "string",
+    "value": "1.234,5 kg"
+   },
+   "options": {
+    "decimalSeparator": ",",
+    "grouping": "."
+   },
+   "expected": "1.234,5 kg"
+  },
+  {
+   "function": "goleSegments",
+   "input": {
+    "type": "string",
+    "value": "1.234,5 kg"
+   },
+   "options": {
+    "decimalSeparator": ",",
+    "grouping": "."
+   },
+   "expected": [
+    {
+     "type": "number",
+     "text": "1234,50",
+     "value": "1.234,5",
+     "integer": "1234",
+     "separator": ",",
+     "fraction": "50",
+     "pairs": [
+      "12",
+      "34",
+      "50"
+     ],
+     "integerPairs": 2,
+     "padLeft": 0,
+     "padRight": 1
+    },
+    {
+     "type": "text",
+     "text": " kg"
+    }
+   ]
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "string",
+    "value": "1.5.2026"
+   },
+   "options": {
+    "decimalSeparator": false
+   },
+   "expected": "01.05.2026"
+  },
+  {
+   "function": "toGolePua",
+   "input": {
+    "type": "string",
+    "value": "1.5.2026"
+   },
+   "options": {
+    "decimalSeparator": false
+   },
+   "expected": ".."
+  },
+  {
+   "function": "goleLabel",
+   "input": {
+    "type": "string",
+    "value": "1.5.2026"
+   },
+   "options": {
+    "decimalSeparator": false
+   },
+   "expected": "1.5.2026"
+  },
+  {
+   "function": "goleSegments",
+   "input": {
+    "type": "string",
+    "value": "1.5.2026"
+   },
+   "options": {
+    "decimalSeparator": false
+   },
+   "expected": [
+    {
+     "type": "number",
+     "text": "01",
+     "value": "1",
+     "integer": "01",
+     "separator": "",
+     "fraction": "",
+     "pairs": [
+      "01"
+     ],
+     "integerPairs": 1,
+     "padLeft": 1,
+     "padRight": 0
+    },
+    {
+     "type": "text",
+     "text": "."
+    },
+    {
+     "type": "number",
+     "text": "05",
+     "value": "5",
+     "integer": "05",
+     "separator": "",
+     "fraction": "",
+     "pairs": [
+      "05"
+     ],
+     "integerPairs": 1,
+     "padLeft": 1,
+     "padRight": 0
+    },
+    {
+     "type": "text",
+     "text": "."
+    },
+    {
+     "type": "number",
+     "text": "2026",
+     "value": "2026",
+     "integer": "2026",
+     "separator": "",
+     "fraction": "",
+     "pairs": [
+      "20",
+      "26"
+     ],
+     "integerPairs": 2,
+     "padLeft": 0,
+     "padRight": 0
+    }
+   ]
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "string",
+    "value": "1 234 567,25 EUR"
+   },
+   "options": {
+    "decimalSeparator": ",",
+    "grouping": " "
+   },
+   "expected": "01234567,25 EUR"
+  },
+  {
+   "function": "toGolePua",
+   "input": {
+    "type": "string",
+    "value": "1 234 567,25 EUR"
+   },
+   "options": {
+    "decimalSeparator": ",",
+    "grouping": " "
+   },
+   "expected": ", EUR"
+  },
+  {
+   "function": "goleLabel",
+   "input": {
+    "type": "string",
+    "value": "1 234 567,25 EUR"
+   },
+   "options": {
+    "decimalSeparator": ",",
+    "grouping": " "
+   },
+   "expected": "1 234 567,25 EUR"
+  },
+  {
+   "function": "goleSegments",
+   "input": {
+    "type": "string",
+    "value": "1 234 567,25 EUR"
+   },
+   "options": {
+    "decimalSeparator": ",",
+    "grouping": " "
+   },
+   "expected": [
+    {
+     "type": "number",
+     "text": "01234567,25",
+     "value": "1 234 567,25",
+     "integer": "01234567",
+     "separator": ",",
+     "fraction": "25",
+     "pairs": [
+      "01",
+      "23",
+      "45",
+      "67",
+      "25"
+     ],
+     "integerPairs": 4,
+     "padLeft": 1,
+     "padRight": 0
+    },
+    {
+     "type": "text",
+     "text": " EUR"
+    }
+   ]
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "string",
+    "value": "1'234.5 CHF"
+   },
+   "options": {
+    "grouping": "'"
+   },
+   "expected": "1234.50 CHF"
+  },
+  {
+   "function": "toGolePua",
+   "input": {
+    "type": "string",
+    "value": "1'234.5 CHF"
+   },
+   "options": {
+    "grouping": "'"
+   },
+   "expected": ". CHF"
+  },
+  {
+   "function": "goleLabel",
+   "input": {
+    "type": "string",
+    "value": "1'234.5 CHF"
+   },
+   "options": {
+    "grouping": "'"
+   },
+   "expected": "1'234.5 CHF"
+  },
+  {
+   "function": "goleSegments",
+   "input": {
+    "type": "string",
+    "value": "1'234.5 CHF"
+   },
+   "options": {
+    "grouping": "'"
+   },
+   "expected": [
+    {
+     "type": "number",
+     "text": "1234.50",
+     "value": "1'234.5",
+     "integer": "1234",
+     "separator": ".",
+     "fraction": "50",
+     "pairs": [
+      "12",
+      "34",
+      "50"
+     ],
+     "integerPairs": 2,
+     "padLeft": 0,
+     "padRight": 1
+    },
+    {
+     "type": "text",
+     "text": " CHF"
+    }
+   ]
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "string",
+    "value": "1,234,5"
+   },
+   "options": {
+    "grouping": ","
+   },
+   "expected": "01,0234,05"
+  },
+  {
+   "function": "toGolePua",
+   "input": {
+    "type": "string",
+    "value": "1,234,5"
+   },
+   "options": {
+    "grouping": ","
+   },
+   "expected": ",,"
+  },
+  {
+   "function": "goleLabel",
+   "input": {
+    "type": "string",
+    "value": "1,234,5"
+   },
+   "options": {
+    "grouping": ","
+   },
+   "expected": "1,234,5"
+  },
+  {
+   "function": "goleSegments",
+   "input": {
+    "type": "string",
+    "value": "1,234,5"
+   },
+   "options": {
+    "grouping": ","
+   },
+   "expected": [
+    {
+     "type": "number",
+     "text": "01",
+     "value": "1",
+     "integer": "01",
+     "separator": "",
+     "fraction": "",
+     "pairs": [
+      "01"
+     ],
+     "integerPairs": 1,
+     "padLeft": 1,
+     "padRight": 0
+    },
+    {
+     "type": "text",
+     "text": ","
+    },
+    {
+     "type": "number",
+     "text": "0234",
+     "value": "234",
+     "integer": "0234",
+     "separator": "",
+     "fraction": "",
+     "pairs": [
+      "02",
+      "34"
+     ],
+     "integerPairs": 2,
+     "padLeft": 1,
+     "padRight": 0
+    },
+    {
+     "type": "text",
+     "text": ","
+    },
+    {
+     "type": "number",
+     "text": "05",
+     "value": "5",
+     "integer": "05",
+     "separator": "",
+     "fraction": "",
+     "pairs": [
+      "05"
+     ],
+     "integerPairs": 1,
+     "padLeft": 1,
+     "padRight": 0
+    }
+   ]
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "string",
+    "value": "1234,567"
+   },
+   "options": {
+    "grouping": ","
+   },
+   "expected": "1234,0567"
+  },
+  {
+   "function": "toGolePua",
+   "input": {
+    "type": "string",
+    "value": "1234,567"
+   },
+   "options": {
+    "grouping": ","
+   },
+   "expected": ","
+  },
+  {
+   "function": "goleLabel",
+   "input": {
+    "type": "string",
+    "value": "1234,567"
+   },
+   "options": {
+    "grouping": ","
+   },
+   "expected": "1234,567"
+  },
+  {
+   "function": "goleSegments",
+   "input": {
+    "type": "string",
+    "value": "1234,567"
+   },
+   "options": {
+    "grouping": ","
+   },
+   "expected": [
+    {
+     "type": "number",
+     "text": "1234",
+     "value": "1234",
+     "integer": "1234",
+     "separator": "",
+     "fraction": "",
+     "pairs": [
+      "12",
+      "34"
+     ],
+     "integerPairs": 2,
+     "padLeft": 0,
+     "padRight": 0
+    },
+    {
+     "type": "text",
+     "text": ","
+    },
+    {
+     "type": "number",
+     "text": "0567",
+     "value": "567",
+     "integer": "0567",
+     "separator": "",
+     "fraction": "",
+     "pairs": [
+      "05",
+      "67"
+     ],
+     "integerPairs": 2,
+     "padLeft": 1,
+     "padRight": 0
+    }
+   ]
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "double",
+    "value": "NaN"
+   },
+   "options": {},
+   "expected": "NaN"
+  },
+  {
+   "function": "goleLabel",
+   "input": {
+    "type": "double",
+    "value": "NaN"
+   },
+   "options": {},
+   "expected": "NaN"
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "double",
+    "value": "-Infinity"
+   },
+   "options": {},
+   "expected": "-Infinity"
+  },
+  {
+   "function": "goleLabel",
+   "input": {
+    "type": "double",
+    "value": "-Infinity"
+   },
+   "options": {},
+   "expected": "-Infinity"
+  },
+  {
+   "function": "toGole",
+   "input": {
+    "type": "double",
+    "value": "Infinity"
+   },
+   "options": {},
+   "expected": "Infinity"
+  },
+  {
+   "function": "goleLabel",
+   "input": {
+    "type": "double",
+    "value": "Infinity"
+   },
+   "options": {},
+   "expected": "Infinity"
+  },
+  {
+   "function": "goleSegments",
+   "input": {
+    "type": "double",
+    "value": "12.5"
+   },
+   "options": {},
+   "expected": [
+    {
+     "type": "number",
+     "text": "12.50",
+     "value": "12.5",
+     "integer": "12",
+     "separator": ".",
+     "fraction": "50",
+     "pairs": [
+      "12",
+      "50"
+     ],
+     "integerPairs": 1,
+     "padLeft": 0,
+     "padRight": 1
+    }
+   ]
+  },
+  {
+   "function": "goleSegments",
+   "input": {
+    "type": "int",
+    "value": "123"
+   },
+   "options": {},
+   "expected": [
+    {
+     "type": "number",
+     "text": "0123",
+     "value": "123",
+     "integer": "0123",
+     "separator": "",
+     "fraction": "",
+     "pairs": [
+      "01",
+      "23"
+     ],
+     "integerPairs": 2,
+     "padLeft": 1,
+     "padRight": 0
+    }
+   ]
+  },
+  {
+   "function": "goleSegments",
+   "input": {
+    "type": "string",
+    "value": ".5"
+   },
+   "options": {},
+   "expected": [
+    {
+     "type": "number",
+     "text": "00.50",
+     "value": "0.5",
+     "integer": "00",
+     "separator": ".",
+     "fraction": "50",
+     "pairs": [
+      "00",
+      "50"
+     ],
+     "integerPairs": 1,
+     "padLeft": 2,
+     "padRight": 1
+    }
+   ]
+  },
+  {
+   "function": "goleSegments",
+   "input": {
+    "type": "string",
+    "value": "0.375"
+   },
+   "options": {},
+   "expected": [
+    {
+     "type": "number",
+     "text": "00.3750",
+     "value": "0.375",
+     "integer": "00",
+     "separator": ".",
+     "fraction": "3750",
+     "pairs": [
+      "00",
+      "37",
+      "50"
+     ],
+     "integerPairs": 1,
+     "padLeft": 1,
+     "padRight": 1
+    }
+   ]
+  },
+  {
+   "function": "goleSegments",
+   "input": {
+    "type": "bigint",
+    "value": "1863486135148634156"
+   },
+   "options": {},
+   "expected": [
+    {
+     "type": "number",
+     "text": "01863486135148634156",
+     "value": "1863486135148634156",
+     "integer": "01863486135148634156",
+     "separator": "",
+     "fraction": "",
+     "pairs": [
+      "01",
+      "86",
+      "34",
+      "86",
+      "13",
+      "51",
+      "48",
+      "63",
+      "41",
+      "56"
+     ],
+     "integerPairs": 10,
+     "padLeft": 1,
+     "padRight": 0
+    }
+   ]
+  },
+  {
+   "function": "goleSegments",
+   "input": {
+    "type": "double",
+    "value": "12.5"
+   },
+   "options": {
+    "build": "pua"
+   },
+   "expected": [
+    {
+     "type": "number",
+     "text": ".",
+     "value": "12.5",
+     "integer": "",
+     "separator": ".",
+     "fraction": "",
+     "pairs": [
+      "12",
+      "50"
+     ],
+     "integerPairs": 1,
+     "padLeft": 0,
+     "padRight": 1
+    }
+   ]
+  },
+  {
+   "function": "goleSegments",
+   "input": {
+    "type": "int",
+    "value": "123"
+   },
+   "options": {
+    "build": "pua"
+   },
+   "expected": [
+    {
+     "type": "number",
+     "text": "",
+     "value": "123",
+     "integer": "",
+     "separator": "",
+     "fraction": "",
+     "pairs": [
+      "01",
+      "23"
+     ],
+     "integerPairs": 2,
+     "padLeft": 1,
+     "padRight": 0
+    }
+   ]
+  },
+  {
+   "function": "goleSegments",
+   "input": {
+    "type": "double",
+    "value": "-4.5"
+   },
+   "options": {
+    "build": "pua"
+   },
+   "expected": [
+    {
+     "type": "text",
+     "text": "-"
+    },
+    {
+     "type": "number",
+     "text": ".",
+     "value": "4.5",
+     "integer": "",
+     "separator": ".",
+     "fraction": "",
+     "pairs": [
+      "04",
+      "50"
+     ],
+     "integerPairs": 1,
+     "padLeft": 1,
+     "padRight": 1
+    }
+   ]
+  },
+  {
+   "function": "parseDecimal",
+   "input": {
+    "type": "string",
+    "value": ""
+   },
+   "options": {},
+   "expected": null
+  },
+  {
+   "function": "parseDecimal",
+   "input": {
+    "type": "string",
+    "value": "."
+   },
+   "options": {},
+   "expected": null
+  },
+  {
+   "function": "parseDecimal",
+   "input": {
+    "type": "string",
+    "value": "-"
+   },
+   "options": {},
+   "expected": null
+  },
+  {
+   "function": "parseDecimal",
+   "input": {
+    "type": "string",
+    "value": "abc"
+   },
+   "options": {},
+   "expected": null
+  },
+  {
+   "function": "parseDecimal",
+   "input": {
+    "type": "string",
+    "value": "12:05"
+   },
+   "options": {},
+   "expected": null
+  },
+  {
+   "function": "parseDecimal",
+   "input": {
+    "type": "string",
+    "value": "1.2.3"
+   },
+   "options": {},
+   "expected": null
+  },
+  {
+   "function": "parseDecimal",
+   "input": {
+    "type": "double",
+    "value": "NaN"
+   },
+   "options": {},
+   "expected": null
+  },
+  {
+   "function": "parseDecimal",
+   "input": {
+    "type": "double",
+    "value": "Infinity"
+   },
+   "options": {},
+   "expected": null
+  },
+  {
+   "function": "parseDecimal",
+   "input": {
+    "type": "string",
+    "value": "e5"
+   },
+   "options": {},
+   "expected": null
+  },
+  {
+   "function": "parseDecimal",
+   "input": {
+    "type": "string",
+    "value": "1.25e3"
+   },
+   "options": {},
+   "expected": {
+    "sign": "",
+    "integer": "1250",
+    "fraction": null
+   }
+  },
+  {
+   "function": "parseDecimal",
+   "input": {
+    "type": "string",
+    "value": "-12e-1"
+   },
+   "options": {},
+   "expected": {
+    "sign": "-",
+    "integer": "1",
+    "fraction": "2"
+   }
+  },
+  {
+   "function": "parseDecimal",
+   "input": {
+    "type": "string",
+    "value": "1e10001"
+   },
+   "options": {},
+   "expected": null
+  },
+  {
+   "function": "parseDecimal",
+   "input": {
+    "type": "string",
+    "value": "1e-3"
+   },
+   "options": {},
+   "expected": {
+    "sign": "",
+    "integer": "",
+    "fraction": "001"
+   }
+  },
+  {
+   "function": "parseDecimal",
+   "input": {
+    "type": "string",
+    "value": "0.000"
+   },
+   "options": {},
+   "expected": {
+    "sign": "",
+    "integer": "0",
+    "fraction": "000"
+   }
+  },
+  {
+   "function": "parseDecimal",
+   "input": {
+    "type": "string",
+    "value": "007"
+   },
+   "options": {},
+   "expected": {
+    "sign": "",
+    "integer": "007",
+    "fraction": null
+   }
+  },
+  {
+   "function": "parseDecimal",
+   "input": {
+    "type": "string",
+    "value": "1,00,000"
+   },
+   "options": {},
+   "expected": {
+    "sign": "",
+    "integer": "100000",
+    "fraction": null
+   }
+  },
+  {
+   "function": "parseDecimal",
+   "input": {
+    "type": "string",
+    "value": "  42  "
+   },
+   "options": {},
+   "expected": {
+    "sign": "",
+    "integer": "42",
+    "fraction": null
+   }
+  },
+  {
+   "function": "parseDecimal",
+   "input": {
+    "type": "string",
+    "value": "+.5"
+   },
+   "options": {},
+   "expected": {
+    "sign": "+",
+    "integer": "",
+    "fraction": "5"
+   }
+  },
+  {
+   "function": "parseDecimal",
+   "input": {
+    "type": "string",
+    "value": "1,2"
+   },
+   "options": {},
+   "expected": null
+  },
+  {
+   "function": "parseDecimal",
+   "input": {
+    "type": "int",
+    "value": "42"
+   },
+   "options": {},
+   "expected": {
+    "sign": "",
+    "integer": "42",
+    "fraction": null
+   }
+  },
+  {
+   "function": "parseDecimal",
+   "input": {
+    "type": "double",
+    "value": "1.5"
+   },
+   "options": {},
+   "expected": {
+    "sign": "",
+    "integer": "1",
+    "fraction": "5"
+   }
+  },
+  {
+   "function": "fromGole",
+   "input": {
+    "type": "string",
+    "value": "0123"
+   },
+   "options": {},
+   "expected": 123
+  },
+  {
+   "function": "fromGole",
+   "input": {
+    "type": "string",
+    "value": "12.50"
+   },
+   "options": {},
+   "expected": 12.5
+  },
+  {
+   "function": "fromGole",
+   "input": {
+    "type": "string",
+    "value": "-0123"
+   },
+   "options": {},
+   "expected": -123
+  },
+  {
+   "function": "fromGole",
+   "input": {
+    "type": "string",
+    "value": "12:05"
+   },
+   "options": {},
+   "expected": "NaN"
+  },
+  {
+   "function": "fromGole",
+   "input": {
+    "type": "string",
+    "value": "."
+   },
+   "options": {},
+   "expected": 12.5
+  },
+  {
+   "function": "fromGole",
+   "input": {
+    "type": "string",
+    "value": "−04.50"
+   },
+   "options": {},
+   "expected": -4.5
+  },
+  {
+   "function": "fromGole",
+   "input": {
+    "type": "string",
+    "value": ""
+   },
+   "options": {},
+   "expected": "NaN"
+  },
+  {
+   "function": "fromGolePua",
+   "input": {
+    "type": "string",
+    "value": ""
+   },
+   "options": {},
+   "expected": "0123"
+  },
+  {
+   "function": "fromGolePua",
+   "input": {
+    "type": "string",
+    "value": "a- 😀"
+   },
+   "options": {},
+   "expected": "a01-23 😀"
+  },
+  {
+   "function": "fromGolePua",
+   "input": {
+    "type": "string",
+    "value": "0123"
+   },
+   "options": {},
+   "expected": "0123"
+  },
+  {
+   "function": "fromGolePua",
+   "input": {
+    "type": "string",
+    "value": ""
+   },
+   "options": {},
+   "expected": ""
+  }
+ ],
+ "dates": [
+  {
+   "date": [
+    2026,
+    11,
+    20,
+    9,
+    5,
+    7
+   ],
+   "pattern": "DD/MM/YYYY HH:mm:ss",
+   "utc": false,
+   "expected": "20/11/2026 09:05:07"
+  },
+  {
+   "date": [
+    2026,
+    11,
+    20,
+    9,
+    5,
+    7
+   ],
+   "pattern": "hh:mm A [at DD]",
+   "utc": false,
+   "expected": "09:05 AM at DD"
+  },
+  {
+   "date": [
+    2026,
+    11,
+    20,
+    21,
+    5,
+    7
+   ],
+   "pattern": "hh:mm A",
+   "utc": false,
+   "expected": "09:05 PM"
+  },
+  {
+   "date": [
+    2026,
+    11,
+    20,
+    0,
+    0,
+    0
+   ],
+   "pattern": "hh:mm A",
+   "utc": false,
+   "expected": "12:00 AM"
+  },
+  {
+   "date": [
+    2026,
+    11,
+    20,
+    12,
+    0,
+    0
+   ],
+   "pattern": "hh:mm A",
+   "utc": false,
+   "expected": "12:00 PM"
+  },
+  {
+   "date": [
+    2026,
+    5,
+    1,
+    0,
+    0,
+    0
+   ],
+   "pattern": "DD.MM.YY",
+   "utc": false,
+   "expected": "01.05.26"
+  },
+  {
+   "date": [
+    2026,
+    11,
+    20,
+    9,
+    5,
+    7
+   ],
+   "pattern": "D.M.YY",
+   "utc": false,
+   "expected": "D.M.26"
+  },
+  {
+   "date": [
+    987,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "pattern": "YYYY-MM-DD",
+   "utc": false,
+   "expected": "0987-01-02"
+  },
+  {
+   "date": [
+    2026,
+    11,
+    20,
+    23,
+    59,
+    58
+   ],
+   "pattern": "YYYY-MM-DD[T]HH:mm:ss[Z]",
+   "utc": true,
+   "expected": "2026-11-20T23:59:58Z"
+  },
+  {
+   "date": [
+    2026,
+    11,
+    20,
+    9,
+    5,
+    7
+   ],
+   "pattern": "[Day] DD [of month MM]",
+   "utc": false,
+   "expected": "Day 20 of month MM"
+  }
+ ]
+}

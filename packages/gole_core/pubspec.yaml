@@ -1,0 +1,19 @@
+name: gole_core
+description: Write numbers, dates and mixed text in the Gole Number System (base 100). Pure Dart text conversion with no Flutter or font dependency.
+version: 1.0.0
+homepage: https://www.esetu.in/gole-number-system
+repository: https://github.com/gole-number-system/gole-flutter/tree/main/packages/gole_core
+issue_tracker: https://github.com/gole-number-system/gole-flutter/issues
+topics:
+  - numbers
+  - formatting
+  - numeral-system
+
+environment:
+  sdk: ^3.6.0
+
+resolution: workspace
+
+dev_dependencies:
+  lints: ^6.0.0
+  test: ^1.25.0

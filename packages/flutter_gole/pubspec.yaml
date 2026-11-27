@@ -1,0 +1,28 @@
+name: flutter_gole
+description: Flutter widgets that show numbers, dates, times and mixed text in the Gole Number System (base 100), with screen reader labels and a theme.
+version: 1.0.0
+homepage: https://www.esetu.in/gole-number-system
+repository: https://github.com/gole-number-system/gole-flutter/tree/main/packages/flutter_gole
+issue_tracker: https://github.com/gole-number-system/gole-flutter/issues
+topics:
+  - numbers
+  - formatting
+  - widget
+  - numeral-system
+
+environment:
+  sdk: ^3.11.0
+  flutter: ">=3.41.0"
+
+resolution: workspace
+
+dependencies:
+  flutter:
+    sdk: flutter
+  gole_core: ^1.0.0
+  gole_number_system_fonts: ^1.0.0
+
+dev_dependencies:
+  flutter_lints: ^6.0.0
+  flutter_test:
+    sdk: flutter

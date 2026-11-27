@@ -1,0 +1,28 @@
+name: flutter_gole_charts
+description: Helpers that show axis titles, tooltips, badges and legends of fl_chart charts in the Gole Number System (base 100).
+version: 1.0.0
+homepage: https://www.esetu.in/gole-number-system
+repository: https://github.com/gole-number-system/gole-flutter/tree/main/packages/flutter_gole_charts
+issue_tracker: https://github.com/gole-number-system/gole-flutter/issues
+topics:
+  - numbers
+  - chart
+  - fl-chart
+  - numeral-system
+
+environment:
+  sdk: ^3.11.0
+  flutter: ">=3.41.0"
+
+resolution: workspace
+
+dependencies:
+  fl_chart: ^1.0.0
+  flutter:
+    sdk: flutter
+  flutter_gole: ^1.0.0
+
+dev_dependencies:
+  flutter_lints: ^6.0.0
+  flutter_test:
+    sdk: flutter
