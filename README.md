@@ -1,6 +1,6 @@
 <p align="center">
   <picture>
-    <img src="docs/images/gole-number-system-lockup-flutter.svg" alt="Gole Number System for Flutter and Dart, a product of eSetu" width="530" />
+    <img src="doc/images/gole-number-system-lockup-flutter.svg" alt="Gole Number System for Flutter and Dart, a product of eSetu" width="530" />
   </picture>
 </p>
 <p align="center"><b>Dart and Flutter packages for showing numbers in the Gole Number System.</b><br/>
